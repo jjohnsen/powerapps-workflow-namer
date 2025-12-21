@@ -1,0 +1,542 @@
+[
+  {
+    "file": "msdyn_actual.md",
+    "displayName": "Actual",
+    "logicalName": "msdyn_actual"
+  },
+  {
+    "file": "msdyn_amsbuild.md",
+    "displayName": "Adaptation Build",
+    "logicalName": "msdyn_amsbuild"
+  },
+  {
+    "file": "msdyn_amsmodel.md",
+    "displayName": "Adaptation Model",
+    "logicalName": "msdyn_amsmodel"
+  },
+  {
+    "file": "msdyn_amsprofile.md",
+    "displayName": "Adaptation Profile",
+    "logicalName": "msdyn_amsprofile"
+  },
+  {
+    "file": "msdyn_amsprofilesettings.md",
+    "displayName": "Adaptation Profile Settings",
+    "logicalName": "msdyn_amsprofilesettings"
+  },
+  {
+    "file": "msdyn_amstag.md",
+    "displayName": "Adaptation Tag",
+    "logicalName": "msdyn_amstag"
+  },
+  {
+    "file": "msdyn_azurenotificationhub.md",
+    "displayName": "Azure notification hub",
+    "logicalName": "msdyn_azurenotificationhub"
+  },
+  {
+    "file": "msdyn_bookableresourceassociation.md",
+    "displayName": "Bookable Resource Association",
+    "logicalName": "msdyn_bookableresourceassociation"
+  },
+  {
+    "file": "msdyn_bookingalert.md",
+    "displayName": "Booking Alert",
+    "logicalName": "msdyn_bookingalert"
+  },
+  {
+    "file": "msdyn_bookingalertstatus.md",
+    "displayName": "Booking Alert Status",
+    "logicalName": "msdyn_bookingalertstatus"
+  },
+  {
+    "file": "msdyn_bookingchange.md",
+    "displayName": "Booking Change",
+    "logicalName": "msdyn_bookingchange"
+  },
+  {
+    "file": "msdyn_bookingrule.md",
+    "displayName": "Booking Rule",
+    "logicalName": "msdyn_bookingrule"
+  },
+  {
+    "file": "msdyn_bookingsetupmetadata.md",
+    "displayName": "Booking Setup Metadata",
+    "logicalName": "msdyn_bookingsetupmetadata"
+  },
+  {
+    "file": "msdyn_businessclosure.md",
+    "displayName": "Business Closure",
+    "logicalName": "msdyn_businessclosure"
+  },
+  {
+    "file": "msdyn_channel.md",
+    "displayName": "channel",
+    "logicalName": "msdyn_channel"
+  },
+  {
+    "file": "msdyn_channelinstancesecret.md",
+    "displayName": "Channel instance secret",
+    "logicalName": "msdyn_channelinstancesecret"
+  },
+  {
+    "file": "msdyn_chatansweroption.md",
+    "displayName": "Survey Answer Option",
+    "logicalName": "msdyn_chatansweroption"
+  },
+  {
+    "file": "msdyn_chatquestionnaireresponse.md",
+    "displayName": "Survey Response",
+    "logicalName": "msdyn_chatquestionnaireresponse"
+  },
+  {
+    "file": "msdyn_chatquestionnaireresponseitem.md",
+    "displayName": "Survey Response Value",
+    "logicalName": "msdyn_chatquestionnaireresponseitem"
+  },
+  {
+    "file": "msdyn_chatwidgetlanguage.md",
+    "displayName": "Chat Widget Language(deprecated)",
+    "logicalName": "msdyn_chatwidgetlanguage"
+  },
+  {
+    "file": "msdyn_clientextension.md",
+    "displayName": "Client Extension",
+    "logicalName": "msdyn_clientextension"
+  },
+  {
+    "file": "msdyn_configuration.md",
+    "displayName": "Configuration",
+    "logicalName": "msdyn_configuration"
+  },
+  {
+    "file": "msdyn_conversation_attribute.md",
+    "displayName": "Conversation Attribute",
+    "logicalName": "msdyn_conversation_attribute"
+  },
+  {
+    "file": "msdyn_customengagementctx.md",
+    "displayName": "Custom Messaging Engagement Context",
+    "logicalName": "msdyn_customengagementctx"
+  },
+  {
+    "file": "msdyn_facebookengagementctx.md",
+    "displayName": "Facebook Engagement Context",
+    "logicalName": "msdyn_facebookengagementctx"
+  },
+  {
+    "file": "msdyn_lineengagementctx.md",
+    "displayName": "LINE Engagement Context",
+    "logicalName": "msdyn_lineengagementctx"
+  },
+  {
+    "file": "msdyn_livechatconfig.md",
+    "displayName": "Chat Widget",
+    "logicalName": "msdyn_livechatconfig"
+  },
+  {
+    "file": "msdyn_livechatengagementctx.md",
+    "displayName": "Live Chat Context",
+    "logicalName": "msdyn_livechatengagementctx"
+  },
+  {
+    "file": "msdyn_livechatwidgetlocation.md",
+    "displayName": "Chat Widget Location",
+    "logicalName": "msdyn_livechatwidgetlocation"
+  },
+  {
+    "file": "msdyn_localizedsurveyquestion.md",
+    "displayName": "Localized Survey Question (Deprecated)",
+    "logicalName": "msdyn_localizedsurveyquestion"
+  },
+  {
+    "file": "msdyn_ocapplebusinessaccount.md",
+    "displayName": "Apple messages for business account",
+    "logicalName": "msdyn_ocapplebusinessaccount"
+  },
+  {
+    "file": "msdyn_ocapplemessagesforbusinessengagementctx.md",
+    "displayName": "Apple messages for business engagement context",
+    "logicalName": "msdyn_ocapplemessagesforbusinessengagementctx"
+  },
+  {
+    "file": "msdyn_ocapplepay.md",
+    "displayName": "OC Apple Pay Entity",
+    "logicalName": "msdyn_ocapplepay"
+  },
+  {
+    "file": "msdyn_occarrier.md",
+    "displayName": "Carrier",
+    "logicalName": "msdyn_occarrier"
+  },
+  {
+    "file": "msdyn_occommunicationprovidersetting.md",
+    "displayName": "Communication Provider Setting",
+    "logicalName": "msdyn_occommunicationprovidersetting"
+  },
+  {
+    "file": "msdyn_occommunicationprovidersettingentry.md",
+    "displayName": "Communication Provider Setting Entry",
+    "logicalName": "msdyn_occommunicationprovidersettingentry"
+  },
+  {
+    "file": "msdyn_occustommessagingchannel.md",
+    "displayName": "Custom messaging channel",
+    "logicalName": "msdyn_occustommessagingchannel"
+  },
+  {
+    "file": "msdyn_ocexternalsecuritysetting.md",
+    "displayName": "External Security Setting",
+    "logicalName": "msdyn_ocexternalsecuritysetting"
+  },
+  {
+    "file": "msdyn_ocfbapplication.md",
+    "displayName": "Facebook Application",
+    "logicalName": "msdyn_ocfbapplication"
+  },
+  {
+    "file": "msdyn_ocfbpage.md",
+    "displayName": "Facebook Page",
+    "logicalName": "msdyn_ocfbpage"
+  },
+  {
+    "file": "msdyn_ocgatekeeperengagementctx.md",
+    "displayName": "Gatekeeper Engagement Context",
+    "logicalName": "msdyn_ocgatekeeperengagementctx"
+  },
+  {
+    "file": "msdyn_ocgooglebusinessmessagesagentaccount.md",
+    "displayName": "Google's Business Messages agent account",
+    "logicalName": "msdyn_ocgooglebusinessmessagesagentaccount"
+  },
+  {
+    "file": "msdyn_ocgooglebusinessmessagesengagementctx.md",
+    "displayName": "Google's Business Messages engagement context",
+    "logicalName": "msdyn_ocgooglebusinessmessagesengagementctx"
+  },
+  {
+    "file": "msdyn_ocgooglebusinessmessagespartneraccount.md",
+    "displayName": "Google's Business Messages partner account",
+    "logicalName": "msdyn_ocgooglebusinessmessagespartneraccount"
+  },
+  {
+    "file": "msdyn_oclinechannelconfig.md",
+    "displayName": "LINE account",
+    "logicalName": "msdyn_oclinechannelconfig"
+  },
+  {
+    "file": "msdyn_ocoutboundconfiguration.md",
+    "displayName": "Outbound Configuration",
+    "logicalName": "msdyn_ocoutboundconfiguration"
+  },
+  {
+    "file": "msdyn_ocoutboundmessage.md",
+    "displayName": "Outbound message",
+    "logicalName": "msdyn_ocoutboundmessage"
+  },
+  {
+    "file": "msdyn_ocphonecallengagementctx.md",
+    "displayName": "Phone Call Engagement Context",
+    "logicalName": "msdyn_ocphonecallengagementctx"
+  },
+  {
+    "file": "msdyn_ocphonemusic.md",
+    "displayName": "Phone Music",
+    "logicalName": "msdyn_ocphonemusic"
+  },
+  {
+    "file": "msdyn_ocphonenumber.md",
+    "displayName": "Phone Number",
+    "logicalName": "msdyn_ocphonenumber"
+  },
+  {
+    "file": "msdyn_ocsmschannelsetting.md",
+    "displayName": "SMS Number settings",
+    "logicalName": "msdyn_ocsmschannelsetting"
+  },
+  {
+    "file": "msdyn_ocsmssettingsecret.md",
+    "displayName": "SMS Setting Secret",
+    "logicalName": "msdyn_ocsmssettingsecret"
+  },
+  {
+    "file": "msdyn_octeamschannelconfig.md",
+    "displayName": "Microsoft Teams account",
+    "logicalName": "msdyn_octeamschannelconfig"
+  },
+  {
+    "file": "msdyn_octwitterapplication.md",
+    "displayName": "Twitter account",
+    "logicalName": "msdyn_octwitterapplication"
+  },
+  {
+    "file": "msdyn_octwitterhandle.md",
+    "displayName": "Twitter handle",
+    "logicalName": "msdyn_octwitterhandle"
+  },
+  {
+    "file": "msdyn_octwitterhandleprovisioningstatus.md",
+    "displayName": "Twitter Handle Provisioning Status",
+    "logicalName": "msdyn_octwitterhandleprovisioningstatus"
+  },
+  {
+    "file": "msdyn_octwitterhandlesecret.md",
+    "displayName": "OC Twitter Handle Secret",
+    "logicalName": "msdyn_octwitterhandlesecret"
+  },
+  {
+    "file": "msdyn_ocvoice.md",
+    "displayName": "Voice",
+    "logicalName": "msdyn_ocvoice"
+  },
+  {
+    "file": "msdyn_ocvoicechannellanguagesetting.md",
+    "displayName": "Voice Channel Language Setting",
+    "logicalName": "msdyn_ocvoicechannellanguagesetting"
+  },
+  {
+    "file": "msdyn_ocvoicechannelsetting.md",
+    "displayName": "Voice Channel Setting",
+    "logicalName": "msdyn_ocvoicechannelsetting"
+  },
+  {
+    "file": "msdyn_ocvoicemail.md",
+    "displayName": "Voicemail",
+    "logicalName": "msdyn_ocvoicemail"
+  },
+  {
+    "file": "msdyn_ocwechatchannelconfig.md",
+    "displayName": "WeChat account",
+    "logicalName": "msdyn_ocwechatchannelconfig"
+  },
+  {
+    "file": "msdyn_ocwhatsappchannelaccount.md",
+    "displayName": "WhatsApp account",
+    "logicalName": "msdyn_ocwhatsappchannelaccount"
+  },
+  {
+    "file": "msdyn_ocwhatsappchannelnumber.md",
+    "displayName": "WhatsApp number",
+    "logicalName": "msdyn_ocwhatsappchannelnumber"
+  },
+  {
+    "file": "msdyn_optimizationrequest.md",
+    "displayName": "Optimization Request",
+    "logicalName": "msdyn_optimizationrequest"
+  },
+  {
+    "file": "msdyn_organizationalunit.md",
+    "displayName": "Organizational Unit",
+    "logicalName": "msdyn_organizationalunit"
+  },
+  {
+    "file": "msdyn_priority.md",
+    "displayName": "Priority",
+    "logicalName": "msdyn_priority"
+  },
+  {
+    "file": "msdyn_proactive_delivery.md",
+    "displayName": "Proactive Delivery",
+    "logicalName": "msdyn_proactive_delivery"
+  },
+  {
+    "file": "msdyn_proactive_delivery_attribute.md",
+    "displayName": "Proactive Delivery Attribute",
+    "logicalName": "msdyn_proactive_delivery_attribute"
+  },
+  {
+    "file": "msdyn_proactive_eng_config_characteristic.md",
+    "displayName": "Proactive Engagement Configuration Characteristic",
+    "logicalName": "msdyn_proactive_eng_config_characteristic"
+  },
+  {
+    "file": "msdyn_proactive_engagement_config.md",
+    "displayName": "Proactive Engagement Configuration",
+    "logicalName": "msdyn_proactive_engagement_config"
+  },
+  {
+    "file": "msdyn_proactive_engagement_config_attribute.md",
+    "displayName": "Proactive Engagement Configuration Attribute",
+    "logicalName": "msdyn_proactive_engagement_config_attribute"
+  },
+  {
+    "file": "msdyn_proactive_engagement_config_status.md",
+    "displayName": "Proactive Engagement Configuration Status",
+    "logicalName": "msdyn_proactive_engagement_config_status"
+  },
+  {
+    "file": "msdyn_questionsequence.md",
+    "displayName": "Survey Question Sequence",
+    "logicalName": "msdyn_questionsequence"
+  },
+  {
+    "file": "msdyn_requirementchange.md",
+    "displayName": "Requirement Change",
+    "logicalName": "msdyn_requirementchange"
+  },
+  {
+    "file": "msdyn_requirementcharacteristic.md",
+    "displayName": "Requirement Characteristic",
+    "logicalName": "msdyn_requirementcharacteristic"
+  },
+  {
+    "file": "msdyn_requirementdependency.md",
+    "displayName": "Requirement Dependency",
+    "logicalName": "msdyn_requirementdependency"
+  },
+  {
+    "file": "msdyn_requirementgroup.md",
+    "displayName": "Requirement Group",
+    "logicalName": "msdyn_requirementgroup"
+  },
+  {
+    "file": "msdyn_requirementorganizationunit.md",
+    "displayName": "Requirement Organization Unit",
+    "logicalName": "msdyn_requirementorganizationunit"
+  },
+  {
+    "file": "msdyn_requirementrelationship.md",
+    "displayName": "Requirement Relationship",
+    "logicalName": "msdyn_requirementrelationship"
+  },
+  {
+    "file": "msdyn_requirementresourcecategory.md",
+    "displayName": "Requirement Resource Category",
+    "logicalName": "msdyn_requirementresourcecategory"
+  },
+  {
+    "file": "msdyn_requirementresourcepreference.md",
+    "displayName": "Requirement Resource Preference",
+    "logicalName": "msdyn_requirementresourcepreference"
+  },
+  {
+    "file": "msdyn_requirementstatus.md",
+    "displayName": "Requirement Status",
+    "logicalName": "msdyn_requirementstatus"
+  },
+  {
+    "file": "msdyn_resourcerequirement.md",
+    "displayName": "Resource Requirement",
+    "logicalName": "msdyn_resourcerequirement"
+  },
+  {
+    "file": "msdyn_resourcerequirementdetail.md",
+    "displayName": "Resource Requirement Detail",
+    "logicalName": "msdyn_resourcerequirementdetail"
+  },
+  {
+    "file": "msdyn_resourceterritory.md",
+    "displayName": "Resource Territory",
+    "logicalName": "msdyn_resourceterritory"
+  },
+  {
+    "file": "msdyn_scenario.md",
+    "displayName": "Scenario",
+    "logicalName": "msdyn_scenario"
+  },
+  {
+    "file": "msdyn_scheduleboardsetting.md",
+    "displayName": "Schedule Board Setting",
+    "logicalName": "msdyn_scheduleboardsetting"
+  },
+  {
+    "file": "msdyn_schedulingfeatureflag.md",
+    "displayName": "Scheduling Feature Flag",
+    "logicalName": "msdyn_schedulingfeatureflag"
+  },
+  {
+    "file": "msdyn_schedulingparameter.md",
+    "displayName": "Scheduling Parameter",
+    "logicalName": "msdyn_schedulingparameter"
+  },
+  {
+    "file": "msdyn_schedulingscope.md",
+    "displayName": "Scheduling Scope",
+    "logicalName": "msdyn_schedulingscope"
+  },
+  {
+    "file": "msdyn_smsengagementctx.md",
+    "displayName": "SMS Engagement Context",
+    "logicalName": "msdyn_smsengagementctx"
+  },
+  {
+    "file": "msdyn_smsnumber.md",
+    "displayName": "SMS Number",
+    "logicalName": "msdyn_smsnumber"
+  },
+  {
+    "file": "msdyn_surveyquestion.md",
+    "displayName": "Survey Question",
+    "logicalName": "msdyn_surveyquestion"
+  },
+  {
+    "file": "msdyn_systemuserschedulersetting.md",
+    "displayName": "System User Scheduler Setting",
+    "logicalName": "msdyn_systemuserschedulersetting"
+  },
+  {
+    "file": "msdyn_teamschannelengagementctx.md",
+    "displayName": "Teams Engagement Context",
+    "logicalName": "msdyn_teamschannelengagementctx"
+  },
+  {
+    "file": "msdyn_timegroup.md",
+    "displayName": "Fulfillment Preference",
+    "logicalName": "msdyn_timegroup"
+  },
+  {
+    "file": "msdyn_timegroupdetail.md",
+    "displayName": "Time Group Detail",
+    "logicalName": "msdyn_timegroupdetail"
+  },
+  {
+    "file": "msdyn_transactionorigin.md",
+    "displayName": "Transaction Origin",
+    "logicalName": "msdyn_transactionorigin"
+  },
+  {
+    "file": "msdyn_twitterengagementctx.md",
+    "displayName": "Twitter Engagement Context",
+    "logicalName": "msdyn_twitterengagementctx"
+  },
+  {
+    "file": "msdyn_voicechannelorganizationsetting.md",
+    "displayName": "Voice channel organization setting",
+    "logicalName": "msdyn_voicechannelorganizationsetting"
+  },
+  {
+    "file": "msdyn_webengagementruleset.md",
+    "displayName": "Web Engagement Ruleset",
+    "logicalName": "msdyn_webengagementruleset"
+  },
+  {
+    "file": "msdyn_webengagementrulesetconfig.md",
+    "displayName": "Web Engagement Ruleset Config",
+    "logicalName": "msdyn_webengagementrulesetconfig"
+  },
+  {
+    "file": "msdyn_webengagementrulesetrevision.md",
+    "displayName": "Web Engagement Ruleset Revision",
+    "logicalName": "msdyn_webengagementrulesetrevision"
+  },
+  {
+    "file": "msdyn_webengagementsitearea.md",
+    "displayName": "Web Engagement Site Area",
+    "logicalName": "msdyn_webengagementsitearea"
+  },
+  {
+    "file": "msdyn_wechatengagementctx.md",
+    "displayName": "WeChat Engagement Context",
+    "logicalName": "msdyn_wechatengagementctx"
+  },
+  {
+    "file": "msdyn_whatsappengagementctx.md",
+    "displayName": "WhatsApp Engagement Context",
+    "logicalName": "msdyn_whatsappengagementctx"
+  },
+  {
+    "file": "msdyn_workhourtemplate.md",
+    "displayName": "Work Template",
+    "logicalName": "msdyn_workhourtemplate"
+  }
+]
