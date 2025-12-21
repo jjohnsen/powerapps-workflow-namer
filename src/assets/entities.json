@@ -1,0 +1,2927 @@
+[
+  {
+    "file": "aaduser.md",
+    "displayName": "Microsoft Entra ID",
+    "logicalName": "aaduser"
+  },
+  {
+    "file": "account.md",
+    "displayName": "Account",
+    "logicalName": "account"
+  },
+  {
+    "file": "aciviewmapper.md",
+    "displayName": "ACIViewMapper",
+    "logicalName": "aciviewmapper"
+  },
+  {
+    "file": "actioncard.md",
+    "displayName": "Action Card",
+    "logicalName": "actioncard"
+  },
+  {
+    "file": "actioncarduserstate.md",
+    "displayName": "ActionCardUserState",
+    "logicalName": "actioncarduserstate"
+  },
+  {
+    "file": "activityfileattachment.md",
+    "displayName": "Activity File Attachment",
+    "logicalName": "activityfileattachment"
+  },
+  {
+    "file": "activitymimeattachment.md",
+    "displayName": "Attachment",
+    "logicalName": "activitymimeattachment"
+  },
+  {
+    "file": "activityparty.md",
+    "displayName": "Activity Party",
+    "logicalName": "activityparty"
+  },
+  {
+    "file": "activitypointer.md",
+    "displayName": "Activity",
+    "logicalName": "activitypointer"
+  },
+  {
+    "file": "adx_externalidentity.md",
+    "displayName": "External Identity",
+    "logicalName": "adx_externalidentity"
+  },
+  {
+    "file": "adx_invitation.md",
+    "displayName": "Invitation",
+    "logicalName": "adx_invitation"
+  },
+  {
+    "file": "adx_inviteredemption.md",
+    "displayName": "Invite Redemption",
+    "logicalName": "adx_inviteredemption"
+  },
+  {
+    "file": "adx_portalcomment.md",
+    "displayName": "Portal Comment",
+    "logicalName": "adx_portalcomment"
+  },
+  {
+    "file": "adx_setting.md",
+    "displayName": "Setting",
+    "logicalName": "adx_setting"
+  },
+  {
+    "file": "adx_webformsession.md",
+    "displayName": "Multistep Form Session",
+    "logicalName": "adx_webformsession"
+  },
+  {
+    "file": "aicopilot.md",
+    "displayName": "AICopilot",
+    "logicalName": "aicopilot"
+  },
+  {
+    "file": "aiplugin.md",
+    "displayName": "AIPlugin",
+    "logicalName": "aiplugin"
+  },
+  {
+    "file": "aipluginauth.md",
+    "displayName": "AIPluginAuth",
+    "logicalName": "aipluginauth"
+  },
+  {
+    "file": "aipluginconversationstarter.md",
+    "displayName": "AI Plugin Conversation Starter",
+    "logicalName": "aipluginconversationstarter"
+  },
+  {
+    "file": "aipluginconversationstartermapping.md",
+    "displayName": "AI Plugin Conversation Starter Mapping",
+    "logicalName": "aipluginconversationstartermapping"
+  },
+  {
+    "file": "aipluginexternalschema.md",
+    "displayName": "AIPluginExternalSchema",
+    "logicalName": "aipluginexternalschema"
+  },
+  {
+    "file": "aipluginexternalschemaproperty.md",
+    "displayName": "AIPluginExternalSchemaProperty",
+    "logicalName": "aipluginexternalschemaproperty"
+  },
+  {
+    "file": "aiplugingovernance.md",
+    "displayName": "AI Plugin Governance",
+    "logicalName": "aiplugingovernance"
+  },
+  {
+    "file": "aiplugingovernanceext.md",
+    "displayName": "AI Plugin Governance Extended",
+    "logicalName": "aiplugingovernanceext"
+  },
+  {
+    "file": "aiplugininstance.md",
+    "displayName": "AIPluginInstance",
+    "logicalName": "aiplugininstance"
+  },
+  {
+    "file": "aipluginoperation.md",
+    "displayName": "AIPluginOperation",
+    "logicalName": "aipluginoperation"
+  },
+  {
+    "file": "aipluginoperationparameter.md",
+    "displayName": "AIPluginOperationParameter",
+    "logicalName": "aipluginoperationparameter"
+  },
+  {
+    "file": "aipluginoperationresponsetemplate.md",
+    "displayName": "AIPluginOperationResponseTemplate",
+    "logicalName": "aipluginoperationresponsetemplate"
+  },
+  {
+    "file": "aiplugintitle.md",
+    "displayName": "AIPluginTitle",
+    "logicalName": "aiplugintitle"
+  },
+  {
+    "file": "aipluginusersetting.md",
+    "displayName": "AIPluginUserSetting",
+    "logicalName": "aipluginusersetting"
+  },
+  {
+    "file": "allowedmcpclient.md",
+    "displayName": "Allowed MCP Client",
+    "logicalName": "allowedmcpclient"
+  },
+  {
+    "file": "annotation.md",
+    "displayName": "Note",
+    "logicalName": "annotation"
+  },
+  {
+    "file": "annualfiscalcalendar.md",
+    "displayName": "Annual Fiscal Calendar",
+    "logicalName": "annualfiscalcalendar"
+  },
+  {
+    "file": "appaction.md",
+    "displayName": "App Action",
+    "logicalName": "appaction"
+  },
+  {
+    "file": "appactionmigration.md",
+    "displayName": "App Action Migration",
+    "logicalName": "appactionmigration"
+  },
+  {
+    "file": "appactionrule.md",
+    "displayName": "App Action Rule",
+    "logicalName": "appactionrule"
+  },
+  {
+    "file": "appconfig.md",
+    "displayName": "App Configuration",
+    "logicalName": "appconfig"
+  },
+  {
+    "file": "appconfiginstance.md",
+    "displayName": "App Configuration Instance",
+    "logicalName": "appconfiginstance"
+  },
+  {
+    "file": "appconfigmaster.md",
+    "displayName": "App Config Master",
+    "logicalName": "appconfigmaster"
+  },
+  {
+    "file": "application.md",
+    "displayName": "Application",
+    "logicalName": "application"
+  },
+  {
+    "file": "applicationuser.md",
+    "displayName": "ApplicationUser",
+    "logicalName": "applicationuser"
+  },
+  {
+    "file": "appmodule.md",
+    "displayName": "Model-driven App",
+    "logicalName": "appmodule"
+  },
+  {
+    "file": "appmodulecomponent.md",
+    "displayName": "App Module Component",
+    "logicalName": "appmodulecomponent"
+  },
+  {
+    "file": "appmoduleroles.md",
+    "displayName": "App Module Roles",
+    "logicalName": "appmoduleroles"
+  },
+  {
+    "file": "appnotification.md",
+    "displayName": "Notification",
+    "logicalName": "appnotification"
+  },
+  {
+    "file": "appointment.md",
+    "displayName": "Appointment",
+    "logicalName": "appointment"
+  },
+  {
+    "file": "approvalprocess.md",
+    "displayName": "Approval Process",
+    "logicalName": "approvalprocess"
+  },
+  {
+    "file": "approvalstageapproval.md",
+    "displayName": "Approval Stage Approval",
+    "logicalName": "approvalstageapproval"
+  },
+  {
+    "file": "approvalstagecondition.md",
+    "displayName": "Approval Stage Condition",
+    "logicalName": "approvalstagecondition"
+  },
+  {
+    "file": "approvalstageintelligent.md",
+    "displayName": "Approval Stage Intelligent",
+    "logicalName": "approvalstageintelligent"
+  },
+  {
+    "file": "approvalstageorder.md",
+    "displayName": "Approval Stage Order",
+    "logicalName": "approvalstageorder"
+  },
+  {
+    "file": "asyncoperation.md",
+    "displayName": "System Job",
+    "logicalName": "asyncoperation"
+  },
+  {
+    "file": "attachment.md",
+    "displayName": "Attachment",
+    "logicalName": "attachment"
+  },
+  {
+    "file": "attribute.md",
+    "displayName": "Attribute",
+    "logicalName": "attribute"
+  },
+  {
+    "file": "attributeclusterconfig.md",
+    "displayName": "Attribute Cluster Config",
+    "logicalName": "attributeclusterconfig"
+  },
+  {
+    "file": "attributeimageconfig.md",
+    "displayName": "Image Attribute Configuration",
+    "logicalName": "attributeimageconfig"
+  },
+  {
+    "file": "attributemaskingrule.md",
+    "displayName": "Secured Masking Column",
+    "logicalName": "attributemaskingrule"
+  },
+  {
+    "file": "attributepicklistvalue.md",
+    "displayName": "Option Set Value",
+    "logicalName": "attributepicklistvalue"
+  },
+  {
+    "file": "audit.md",
+    "displayName": "Auditing",
+    "logicalName": "audit"
+  },
+  {
+    "file": "backgroundoperation.md",
+    "displayName": "Background Operation",
+    "logicalName": "backgroundoperation"
+  },
+  {
+    "file": "bot.md",
+    "displayName": "Copilot",
+    "logicalName": "bot"
+  },
+  {
+    "file": "botcomponent.md",
+    "displayName": "Copilot component",
+    "logicalName": "botcomponent"
+  },
+  {
+    "file": "botcomponentcollection.md",
+    "displayName": "Copilot component collection",
+    "logicalName": "botcomponentcollection"
+  },
+  {
+    "file": "bulkdeletefailure.md",
+    "displayName": "Bulk Delete Failure",
+    "logicalName": "bulkdeletefailure"
+  },
+  {
+    "file": "bulkdeleteoperation.md",
+    "displayName": "Bulk Delete Operation",
+    "logicalName": "bulkdeleteoperation"
+  },
+  {
+    "file": "businessprocess.md",
+    "displayName": "Business Process",
+    "logicalName": "businessprocess"
+  },
+  {
+    "file": "businessunit.md",
+    "displayName": "Business Unit",
+    "logicalName": "businessunit"
+  },
+  {
+    "file": "businessunitnewsarticle.md",
+    "displayName": "Announcement",
+    "logicalName": "businessunitnewsarticle"
+  },
+  {
+    "file": "calendar.md",
+    "displayName": "Calendar",
+    "logicalName": "calendar"
+  },
+  {
+    "file": "calendarrule.md",
+    "displayName": "Calendar Rule",
+    "logicalName": "calendarrule"
+  },
+  {
+    "file": "callbackregistration.md",
+    "displayName": "Callback Registration",
+    "logicalName": "callbackregistration"
+  },
+  {
+    "file": "canvasapp.md",
+    "displayName": "Canvas App",
+    "logicalName": "canvasapp"
+  },
+  {
+    "file": "card.md",
+    "displayName": "Card",
+    "logicalName": "card"
+  },
+  {
+    "file": "cardstateitem.md",
+    "displayName": "Card State Item",
+    "logicalName": "cardstateitem"
+  },
+  {
+    "file": "catalog.md",
+    "displayName": "Catalog",
+    "logicalName": "catalog"
+  },
+  {
+    "file": "catalogassignment.md",
+    "displayName": "Catalog Assignment",
+    "logicalName": "catalogassignment"
+  },
+  {
+    "file": "category.md",
+    "displayName": "Category",
+    "logicalName": "category"
+  },
+  {
+    "file": "certificatecredential.md",
+    "displayName": "CertificateCredential",
+    "logicalName": "certificatecredential"
+  },
+  {
+    "file": "chat.md",
+    "displayName": "Teams chat",
+    "logicalName": "chat"
+  },
+  {
+    "file": "columnmapping.md",
+    "displayName": "Column Mapping",
+    "logicalName": "columnmapping"
+  },
+  {
+    "file": "complexcontrol.md",
+    "displayName": "Process Configuration",
+    "logicalName": "complexcontrol"
+  },
+  {
+    "file": "componentchangesetpayload.md",
+    "displayName": "Component Changeset Payload",
+    "logicalName": "componentchangesetpayload"
+  },
+  {
+    "file": "componentchangesetversion.md",
+    "displayName": "Component Changeset Version",
+    "logicalName": "componentchangesetversion"
+  },
+  {
+    "file": "componentversion.md",
+    "displayName": "Component Version",
+    "logicalName": "componentversion"
+  },
+  {
+    "file": "componentversiondatasource.md",
+    "displayName": "Component Version Data Source",
+    "logicalName": "componentversiondatasource"
+  },
+  {
+    "file": "componentversionnrddatasource.md",
+    "displayName": "Component Version (Internal)",
+    "logicalName": "componentversionnrddatasource"
+  },
+  {
+    "file": "connection.md",
+    "displayName": "Connection",
+    "logicalName": "connection"
+  },
+  {
+    "file": "connectioninstance.md",
+    "displayName": "Connection Instance",
+    "logicalName": "connectioninstance"
+  },
+  {
+    "file": "connectionreference.md",
+    "displayName": "Connection Reference",
+    "logicalName": "connectionreference"
+  },
+  {
+    "file": "connectionrole.md",
+    "displayName": "Connection Role",
+    "logicalName": "connectionrole"
+  },
+  {
+    "file": "connector.md",
+    "displayName": "Connector",
+    "logicalName": "connector"
+  },
+  {
+    "file": "contact.md",
+    "displayName": "Contact",
+    "logicalName": "contact"
+  },
+  {
+    "file": "conversationtranscript.md",
+    "displayName": "ConversationTranscript",
+    "logicalName": "conversationtranscript"
+  },
+  {
+    "file": "copilotexamplequestion.md",
+    "displayName": "CopilotExampleQuestion",
+    "logicalName": "copilotexamplequestion"
+  },
+  {
+    "file": "copilotglossaryterm.md",
+    "displayName": "CopilotGlossaryTerm",
+    "logicalName": "copilotglossaryterm"
+  },
+  {
+    "file": "copilotsynonyms.md",
+    "displayName": "CopilotSynonyms",
+    "logicalName": "copilotsynonyms"
+  },
+  {
+    "file": "credential.md",
+    "displayName": "Credential",
+    "logicalName": "credential"
+  },
+  {
+    "file": "customapi.md",
+    "displayName": "Custom API",
+    "logicalName": "customapi"
+  },
+  {
+    "file": "customapirequestparameter.md",
+    "displayName": "Custom API Request Parameter",
+    "logicalName": "customapirequestparameter"
+  },
+  {
+    "file": "customapiresponseproperty.md",
+    "displayName": "Custom API Response Property",
+    "logicalName": "customapiresponseproperty"
+  },
+  {
+    "file": "customcontrol.md",
+    "displayName": "Custom Control",
+    "logicalName": "customcontrol"
+  },
+  {
+    "file": "customcontroldefaultconfig.md",
+    "displayName": "Custom Control Default Config",
+    "logicalName": "customcontroldefaultconfig"
+  },
+  {
+    "file": "customcontrolresource.md",
+    "displayName": "Custom Control Resource",
+    "logicalName": "customcontrolresource"
+  },
+  {
+    "file": "customeraddress.md",
+    "displayName": "Address",
+    "logicalName": "customeraddress"
+  },
+  {
+    "file": "datalakefolder.md",
+    "displayName": "Data Lake Folder",
+    "logicalName": "datalakefolder"
+  },
+  {
+    "file": "datalakefolderpermission.md",
+    "displayName": "Data Lake Folder Permission",
+    "logicalName": "datalakefolderpermission"
+  },
+  {
+    "file": "datalakeworkspace.md",
+    "displayName": "Data Lake Workspace",
+    "logicalName": "datalakeworkspace"
+  },
+  {
+    "file": "datalakeworkspacepermission.md",
+    "displayName": "Data Lake Workspace Permission",
+    "logicalName": "datalakeworkspacepermission"
+  },
+  {
+    "file": "dataperformance.md",
+    "displayName": "Data Performance Dashboard",
+    "logicalName": "dataperformance"
+  },
+  {
+    "file": "dataprocessingconfiguration.md",
+    "displayName": "Data Processing configuration",
+    "logicalName": "dataprocessingconfiguration"
+  },
+  {
+    "file": "delegatedauthorization.md",
+    "displayName": "DelegatedAuthorization",
+    "logicalName": "delegatedauthorization"
+  },
+  {
+    "file": "dependency.md",
+    "displayName": "Dependency",
+    "logicalName": "dependency"
+  },
+  {
+    "file": "desktopflowbinary.md",
+    "displayName": "Desktop Flow Binary",
+    "logicalName": "desktopflowbinary"
+  },
+  {
+    "file": "desktopflowmodule.md",
+    "displayName": "Desktop Flow Module",
+    "logicalName": "desktopflowmodule"
+  },
+  {
+    "file": "displaystring.md",
+    "displayName": "Display String",
+    "logicalName": "displaystring"
+  },
+  {
+    "file": "documenttemplate.md",
+    "displayName": "Document Template",
+    "logicalName": "documenttemplate"
+  },
+  {
+    "file": "duplicaterecord.md",
+    "displayName": "Duplicate Record",
+    "logicalName": "duplicaterecord"
+  },
+  {
+    "file": "duplicaterule.md",
+    "displayName": "Duplicate Detection Rule",
+    "logicalName": "duplicaterule"
+  },
+  {
+    "file": "duplicaterulecondition.md",
+    "displayName": "Duplicate Rule Condition",
+    "logicalName": "duplicaterulecondition"
+  },
+  {
+    "file": "dvfilesearch.md",
+    "displayName": "DVFileSearch",
+    "logicalName": "dvfilesearch"
+  },
+  {
+    "file": "dvfilesearchattribute.md",
+    "displayName": "DVFileSearchAttribute",
+    "logicalName": "dvfilesearchattribute"
+  },
+  {
+    "file": "dvfilesearchentity.md",
+    "displayName": "DVFileSearchEntity",
+    "logicalName": "dvfilesearchentity"
+  },
+  {
+    "file": "dvtablesearch.md",
+    "displayName": "DVTableSearch",
+    "logicalName": "dvtablesearch"
+  },
+  {
+    "file": "dvtablesearchattribute.md",
+    "displayName": "DVTableSearchAttribute",
+    "logicalName": "dvtablesearchattribute"
+  },
+  {
+    "file": "dvtablesearchentity.md",
+    "displayName": "DVTableSearchEntity",
+    "logicalName": "dvtablesearchentity"
+  },
+  {
+    "file": "elasticfileattachment.md",
+    "displayName": "ElasticFileAttachment",
+    "logicalName": "elasticfileattachment"
+  },
+  {
+    "file": "email.md",
+    "displayName": "Email",
+    "logicalName": "email"
+  },
+  {
+    "file": "emailaddressconfiguration.md",
+    "displayName": "Email Address Configuration",
+    "logicalName": "emailaddressconfiguration"
+  },
+  {
+    "file": "emailserverprofile.md",
+    "displayName": "Email Server Profile",
+    "logicalName": "emailserverprofile"
+  },
+  {
+    "file": "entity.md",
+    "displayName": "Entity",
+    "logicalName": "entity"
+  },
+  {
+    "file": "entityanalyticsconfig.md",
+    "displayName": "Entity Analytics Config",
+    "logicalName": "entityanalyticsconfig"
+  },
+  {
+    "file": "entityclusterconfig.md",
+    "displayName": "Entity Cluster Configuration",
+    "logicalName": "entityclusterconfig"
+  },
+  {
+    "file": "entitydataprovider.md",
+    "displayName": "Virtual Entity Data Provider",
+    "logicalName": "entitydataprovider"
+  },
+  {
+    "file": "entityimageconfig.md",
+    "displayName": "Entity Image Configuration",
+    "logicalName": "entityimageconfig"
+  },
+  {
+    "file": "entityindex.md",
+    "displayName": "Entity Index",
+    "logicalName": "entityindex"
+  },
+  {
+    "file": "entitykey.md",
+    "displayName": "Entity Key",
+    "logicalName": "entitykey"
+  },
+  {
+    "file": "entityrecordfilter.md",
+    "displayName": "EntityRecordFilter",
+    "logicalName": "entityrecordfilter"
+  },
+  {
+    "file": "entityrelationship.md",
+    "displayName": "Entity Relationship",
+    "logicalName": "entityrelationship"
+  },
+  {
+    "file": "environmentvariabledefinition.md",
+    "displayName": "Environment Variable Definition",
+    "logicalName": "environmentvariabledefinition"
+  },
+  {
+    "file": "environmentvariablevalue.md",
+    "displayName": "Environment Variable Value",
+    "logicalName": "environmentvariablevalue"
+  },
+  {
+    "file": "eventexpanderbreadcrumb.md",
+    "displayName": "Event Expander Breadcrumb",
+    "logicalName": "eventexpanderbreadcrumb"
+  },
+  {
+    "file": "exchangesyncidmapping.md",
+    "displayName": "Exchange Sync Id Mapping",
+    "logicalName": "exchangesyncidmapping"
+  },
+  {
+    "file": "expiredprocess.md",
+    "displayName": "Expired Process",
+    "logicalName": "expiredprocess"
+  },
+  {
+    "file": "exportedexcel.md",
+    "displayName": "Exported Excel",
+    "logicalName": "exportedexcel"
+  },
+  {
+    "file": "exportsolutionupload.md",
+    "displayName": "ExportSolutionUpload",
+    "logicalName": "exportsolutionupload"
+  },
+  {
+    "file": "fabricaiskill.md",
+    "displayName": "Fabric AISkill",
+    "logicalName": "fabricaiskill"
+  },
+  {
+    "file": "fax.md",
+    "displayName": "Fax",
+    "logicalName": "fax"
+  },
+  {
+    "file": "featurecontrolsetting.md",
+    "displayName": "FeatureControlSetting",
+    "logicalName": "featurecontrolsetting"
+  },
+  {
+    "file": "federatedknowledgeconfiguration.md",
+    "displayName": "FederatedKnowledgeConfiguration",
+    "logicalName": "federatedknowledgeconfiguration"
+  },
+  {
+    "file": "federatedknowledgeentityconfiguration.md",
+    "displayName": "FederatedKnowledgeEntityConfiguration",
+    "logicalName": "federatedknowledgeentityconfiguration"
+  },
+  {
+    "file": "feedback.md",
+    "displayName": "Feedback",
+    "logicalName": "feedback"
+  },
+  {
+    "file": "fieldpermission.md",
+    "displayName": "Field Permission",
+    "logicalName": "fieldpermission"
+  },
+  {
+    "file": "fieldsecurityprofile.md",
+    "displayName": "Field Security Profile",
+    "logicalName": "fieldsecurityprofile"
+  },
+  {
+    "file": "fileattachment.md",
+    "displayName": "FileAttachment",
+    "logicalName": "fileattachment"
+  },
+  {
+    "file": "fixedmonthlyfiscalcalendar.md",
+    "displayName": "Fixed Monthly Fiscal Calendar",
+    "logicalName": "fixedmonthlyfiscalcalendar"
+  },
+  {
+    "file": "flowaggregation.md",
+    "displayName": "Flow Aggregation",
+    "logicalName": "flowaggregation"
+  },
+  {
+    "file": "flowcapacityassignment.md",
+    "displayName": "Flow Capacity Assignment",
+    "logicalName": "flowcapacityassignment"
+  },
+  {
+    "file": "flowcredentialapplication.md",
+    "displayName": "Flow Credential Application",
+    "logicalName": "flowcredentialapplication"
+  },
+  {
+    "file": "flowevent.md",
+    "displayName": "Flow Event",
+    "logicalName": "flowevent"
+  },
+  {
+    "file": "flowlog.md",
+    "displayName": "Flow Log",
+    "logicalName": "flowlog"
+  },
+  {
+    "file": "flowmachine.md",
+    "displayName": "Flow Machine",
+    "logicalName": "flowmachine"
+  },
+  {
+    "file": "flowmachinegroup.md",
+    "displayName": "Flow Machine Group",
+    "logicalName": "flowmachinegroup"
+  },
+  {
+    "file": "flowmachineimage.md",
+    "displayName": "Flow Machine Image",
+    "logicalName": "flowmachineimage"
+  },
+  {
+    "file": "flowmachineimageversion.md",
+    "displayName": "Flow Machine Image Version",
+    "logicalName": "flowmachineimageversion"
+  },
+  {
+    "file": "flowmachinenetwork.md",
+    "displayName": "Flow Machine Network",
+    "logicalName": "flowmachinenetwork"
+  },
+  {
+    "file": "flowrun.md",
+    "displayName": "Flow Run",
+    "logicalName": "flowrun"
+  },
+  {
+    "file": "flowsession.md",
+    "displayName": "Flow Session",
+    "logicalName": "flowsession"
+  },
+  {
+    "file": "flowsessionbinary.md",
+    "displayName": "Flow Session Binary",
+    "logicalName": "flowsessionbinary"
+  },
+  {
+    "file": "fxexpression.md",
+    "displayName": "FxExpression",
+    "logicalName": "fxexpression"
+  },
+  {
+    "file": "gitbranch.md",
+    "displayName": "Git Branch",
+    "logicalName": "gitbranch"
+  },
+  {
+    "file": "gitconfigurationretrievaldatasource.md",
+    "displayName": "Git Configuration Retrieval Data Source",
+    "logicalName": "gitconfigurationretrievaldatasource"
+  },
+  {
+    "file": "gitorganization.md",
+    "displayName": "Git Organization",
+    "logicalName": "gitorganization"
+  },
+  {
+    "file": "gitproject.md",
+    "displayName": "Git Project",
+    "logicalName": "gitproject"
+  },
+  {
+    "file": "gitrepository.md",
+    "displayName": "Git Repository",
+    "logicalName": "gitrepository"
+  },
+  {
+    "file": "gitsolution.md",
+    "displayName": "Git Solution",
+    "logicalName": "gitsolution"
+  },
+  {
+    "file": "goal.md",
+    "displayName": "Goal",
+    "logicalName": "goal"
+  },
+  {
+    "file": "goalrollupquery.md",
+    "displayName": "Rollup Query",
+    "logicalName": "goalrollupquery"
+  },
+  {
+    "file": "governanceconfiguration.md",
+    "displayName": "Governance Configuration",
+    "logicalName": "governanceconfiguration"
+  },
+  {
+    "file": "import.md",
+    "displayName": "Data Import",
+    "logicalName": "import"
+  },
+  {
+    "file": "importdata.md",
+    "displayName": "Import Data",
+    "logicalName": "importdata"
+  },
+  {
+    "file": "importentitymapping.md",
+    "displayName": "Import Entity Mapping",
+    "logicalName": "importentitymapping"
+  },
+  {
+    "file": "importfile.md",
+    "displayName": "Import Source File",
+    "logicalName": "importfile"
+  },
+  {
+    "file": "importjob.md",
+    "displayName": "Import Job",
+    "logicalName": "importjob"
+  },
+  {
+    "file": "importlog.md",
+    "displayName": "Import Log",
+    "logicalName": "importlog"
+  },
+  {
+    "file": "importmap.md",
+    "displayName": "Data Map",
+    "logicalName": "importmap"
+  },
+  {
+    "file": "indexattributes.md",
+    "displayName": "Index Attribute",
+    "logicalName": "indexattributes"
+  },
+  {
+    "file": "indexedtrait.md",
+    "displayName": "indexedtrait",
+    "logicalName": "indexedtrait"
+  },
+  {
+    "file": "intelligentmemory.md",
+    "displayName": "IntelligentMemory",
+    "logicalName": "intelligentmemory"
+  },
+  {
+    "file": "interactionforemail.md",
+    "displayName": "Interaction for Email",
+    "logicalName": "interactionforemail"
+  },
+  {
+    "file": "invaliddependency.md",
+    "displayName": "Invalid Dependency",
+    "logicalName": "invaliddependency"
+  },
+  {
+    "file": "kbarticle.md",
+    "displayName": "Article",
+    "logicalName": "kbarticle"
+  },
+  {
+    "file": "kbarticlecomment.md",
+    "displayName": "Article Comment",
+    "logicalName": "kbarticlecomment"
+  },
+  {
+    "file": "kbarticletemplate.md",
+    "displayName": "Article Template",
+    "logicalName": "kbarticletemplate"
+  },
+  {
+    "file": "keyvaultreference.md",
+    "displayName": "Key Vault Reference",
+    "logicalName": "keyvaultreference"
+  },
+  {
+    "file": "knowledgearticle.md",
+    "displayName": "Knowledge Article",
+    "logicalName": "knowledgearticle"
+  },
+  {
+    "file": "knowledgearticleviews.md",
+    "displayName": "Knowledge Article Views",
+    "logicalName": "knowledgearticleviews"
+  },
+  {
+    "file": "knowledgebaserecord.md",
+    "displayName": "Knowledge Base Record",
+    "logicalName": "knowledgebaserecord"
+  },
+  {
+    "file": "knowledgefaq.md",
+    "displayName": "Knowledge FAQ",
+    "logicalName": "knowledgefaq"
+  },
+  {
+    "file": "knowledgesourceconsumer.md",
+    "displayName": "Knowledge Source Consumer",
+    "logicalName": "knowledgesourceconsumer"
+  },
+  {
+    "file": "knowledgesourceprofile.md",
+    "displayName": "Knowledge Source Profile",
+    "logicalName": "knowledgesourceprofile"
+  },
+  {
+    "file": "languagelocale.md",
+    "displayName": "Language",
+    "logicalName": "languagelocale"
+  },
+  {
+    "file": "languageprovisioningstate.md",
+    "displayName": "Language Provisioning State",
+    "logicalName": "languageprovisioningstate"
+  },
+  {
+    "file": "letter.md",
+    "displayName": "Letter",
+    "logicalName": "letter"
+  },
+  {
+    "file": "lookupmapping.md",
+    "displayName": "Lookup Mapping",
+    "logicalName": "lookupmapping"
+  },
+  {
+    "file": "mailbox.md",
+    "displayName": "Mailbox",
+    "logicalName": "mailbox"
+  },
+  {
+    "file": "mailboxtrackingfolder.md",
+    "displayName": "Mailbox Auto Tracking Folder",
+    "logicalName": "mailboxtrackingfolder"
+  },
+  {
+    "file": "mailmergetemplate.md",
+    "displayName": "Mail Merge Template",
+    "logicalName": "mailmergetemplate"
+  },
+  {
+    "file": "mainfewshot.md",
+    "displayName": "MainFewShot",
+    "logicalName": "mainfewshot"
+  },
+  {
+    "file": "makerfewshot.md",
+    "displayName": "MakerFewShot",
+    "logicalName": "makerfewshot"
+  },
+  {
+    "file": "managedidentity.md",
+    "displayName": "Managed Identity",
+    "logicalName": "managedidentity"
+  },
+  {
+    "file": "managedproperty.md",
+    "displayName": "Managed Property",
+    "logicalName": "managedproperty"
+  },
+  {
+    "file": "maskingrule.md",
+    "displayName": "Secured Masking Rule",
+    "logicalName": "maskingrule"
+  },
+  {
+    "file": "metadataforarchival.md",
+    "displayName": "MetadataForArchival",
+    "logicalName": "metadataforarchival"
+  },
+  {
+    "file": "metric.md",
+    "displayName": "Goal Metric",
+    "logicalName": "metric"
+  },
+  {
+    "file": "mobileofflineprofile.md",
+    "displayName": "Mobile Offline Profile",
+    "logicalName": "mobileofflineprofile"
+  },
+  {
+    "file": "mobileofflineprofileextension.md",
+    "displayName": "MobileOfflineProfileExtension",
+    "logicalName": "mobileofflineprofileextension"
+  },
+  {
+    "file": "mobileofflineprofileitem.md",
+    "displayName": "Mobile Offline Profile Item",
+    "logicalName": "mobileofflineprofileitem"
+  },
+  {
+    "file": "mobileofflineprofileitemassociation.md",
+    "displayName": "Mobile Offline Profile Item Association",
+    "logicalName": "mobileofflineprofileitemassociation"
+  },
+  {
+    "file": "mobileofflineprofileitemfilter.md",
+    "displayName": "MobileOfflineProfileItemFilter",
+    "logicalName": "mobileofflineprofileitemfilter"
+  },
+  {
+    "file": "monthlyfiscalcalendar.md",
+    "displayName": "Monthly Fiscal Calendar",
+    "logicalName": "monthlyfiscalcalendar"
+  },
+  {
+    "file": "msdyn_aibdataset.md",
+    "displayName": "AI Builder Dataset",
+    "logicalName": "msdyn_aibdataset"
+  },
+  {
+    "file": "msdyn_aibdatasetfile.md",
+    "displayName": "AI Builder Dataset File",
+    "logicalName": "msdyn_aibdatasetfile"
+  },
+  {
+    "file": "msdyn_aibdatasetrecord.md",
+    "displayName": "AI Builder Dataset Record",
+    "logicalName": "msdyn_aibdatasetrecord"
+  },
+  {
+    "file": "msdyn_aibdatasetscontainer.md",
+    "displayName": "AI Builder Datasets Container",
+    "logicalName": "msdyn_aibdatasetscontainer"
+  },
+  {
+    "file": "msdyn_aibfeedbackloop.md",
+    "displayName": "AI Builder Feedback Loop",
+    "logicalName": "msdyn_aibfeedbackloop"
+  },
+  {
+    "file": "msdyn_aibfile.md",
+    "displayName": "AI Builder File",
+    "logicalName": "msdyn_aibfile"
+  },
+  {
+    "file": "msdyn_aibfileattacheddata.md",
+    "displayName": "AI Builder File Attached Data",
+    "logicalName": "msdyn_aibfileattacheddata"
+  },
+  {
+    "file": "msdyn_aiconfiguration.md",
+    "displayName": "AI Configuration",
+    "logicalName": "msdyn_aiconfiguration"
+  },
+  {
+    "file": "msdyn_aiconfigurationsearch.md",
+    "displayName": "AI Configuration Search",
+    "logicalName": "msdyn_aiconfigurationsearch"
+  },
+  {
+    "file": "msdyn_aidataprocessingevent.md",
+    "displayName": "Data Processing Event",
+    "logicalName": "msdyn_aidataprocessingevent"
+  },
+  {
+    "file": "msdyn_aidocumenttemplate.md",
+    "displayName": "AI Document Template",
+    "logicalName": "msdyn_aidocumenttemplate"
+  },
+  {
+    "file": "msdyn_aievaluationconfiguration.md",
+    "displayName": "AI Evaluation Configuration",
+    "logicalName": "msdyn_aievaluationconfiguration"
+  },
+  {
+    "file": "msdyn_aievaluationmetric.md",
+    "displayName": "AI Evaluation Metric",
+    "logicalName": "msdyn_aievaluationmetric"
+  },
+  {
+    "file": "msdyn_aievaluationrun.md",
+    "displayName": "AI Evaluation Run",
+    "logicalName": "msdyn_aievaluationrun"
+  },
+  {
+    "file": "msdyn_aievent.md",
+    "displayName": "AI Event",
+    "logicalName": "msdyn_aievent"
+  },
+  {
+    "file": "msdyn_aifptrainingdocument.md",
+    "displayName": "AI Form Processing Document",
+    "logicalName": "msdyn_aifptrainingdocument"
+  },
+  {
+    "file": "msdyn_aimodel.md",
+    "displayName": "AI Model",
+    "logicalName": "msdyn_aimodel"
+  },
+  {
+    "file": "msdyn_aiodimage.md",
+    "displayName": "AI Object Detection Image",
+    "logicalName": "msdyn_aiodimage"
+  },
+  {
+    "file": "msdyn_aiodlabel.md",
+    "displayName": "AI Object Detection Label",
+    "logicalName": "msdyn_aiodlabel"
+  },
+  {
+    "file": "msdyn_aiodtrainingboundingbox.md",
+    "displayName": "AI Object Detection Bounding Box",
+    "logicalName": "msdyn_aiodtrainingboundingbox"
+  },
+  {
+    "file": "msdyn_aiodtrainingimage.md",
+    "displayName": "AI Object Detection Image Mapping",
+    "logicalName": "msdyn_aiodtrainingimage"
+  },
+  {
+    "file": "msdyn_aioptimization.md",
+    "displayName": "AI Optimization",
+    "logicalName": "msdyn_aioptimization"
+  },
+  {
+    "file": "msdyn_aioptimizationprivatedata.md",
+    "displayName": "AI Optimization Private Data",
+    "logicalName": "msdyn_aioptimizationprivatedata"
+  },
+  {
+    "file": "msdyn_aitemplate.md",
+    "displayName": "AI Template",
+    "logicalName": "msdyn_aitemplate"
+  },
+  {
+    "file": "msdyn_aitestcase.md",
+    "displayName": "AI Test Case",
+    "logicalName": "msdyn_aitestcase"
+  },
+  {
+    "file": "msdyn_aitestcasedocument.md",
+    "displayName": "AI Test Case Document",
+    "logicalName": "msdyn_aitestcasedocument"
+  },
+  {
+    "file": "msdyn_aitestcaseinput.md",
+    "displayName": "AI Test Case Input",
+    "logicalName": "msdyn_aitestcaseinput"
+  },
+  {
+    "file": "msdyn_aitestrun.md",
+    "displayName": "AI Test Run",
+    "logicalName": "msdyn_aitestrun"
+  },
+  {
+    "file": "msdyn_aitestrunbatch.md",
+    "displayName": "AI Test Run Batch",
+    "logicalName": "msdyn_aitestrunbatch"
+  },
+  {
+    "file": "msdyn_analysiscomponent.md",
+    "displayName": "Analysis Component",
+    "logicalName": "msdyn_analysiscomponent"
+  },
+  {
+    "file": "msdyn_analysisjob.md",
+    "displayName": "Analysis Job",
+    "logicalName": "msdyn_analysisjob"
+  },
+  {
+    "file": "msdyn_analysisoverride.md",
+    "displayName": "Analysis Override",
+    "logicalName": "msdyn_analysisoverride"
+  },
+  {
+    "file": "msdyn_analysisresult.md",
+    "displayName": "Analysis Result",
+    "logicalName": "msdyn_analysisresult"
+  },
+  {
+    "file": "msdyn_analysisresultdetail.md",
+    "displayName": "Analysis Result Detail",
+    "logicalName": "msdyn_analysisresultdetail"
+  },
+  {
+    "file": "msdyn_appinsightsmetadata.md",
+    "displayName": "App Insights Metadata",
+    "logicalName": "msdyn_appinsightsmetadata"
+  },
+  {
+    "file": "msdyn_componentlayer.md",
+    "displayName": "Component Layer",
+    "logicalName": "msdyn_componentlayer"
+  },
+  {
+    "file": "msdyn_componentlayerdatasource.md",
+    "displayName": "Component Layer Data Source",
+    "logicalName": "msdyn_componentlayerdatasource"
+  },
+  {
+    "file": "msdyn_connectordatasource.md",
+    "displayName": "Virtual Connector Data Source",
+    "logicalName": "msdyn_connectordatasource"
+  },
+  {
+    "file": "msdyn_copilotinteractions.md",
+    "displayName": "Copilot Interactions",
+    "logicalName": "msdyn_copilotinteractions"
+  },
+  {
+    "file": "msdyn_customcontrolextendedsettings.md",
+    "displayName": "Custom Control Extended Setting",
+    "logicalName": "msdyn_customcontrolextendedsettings"
+  },
+  {
+    "file": "msdyn_dataflow.md",
+    "displayName": "Dataflow",
+    "logicalName": "msdyn_dataflow"
+  },
+  {
+    "file": "msdyn_dataflow_datalakefolder.md",
+    "displayName": "Dataflow DatalakeFolder",
+    "logicalName": "msdyn_dataflow_datalakefolder"
+  },
+  {
+    "file": "msdyn_dataflowconnectionreference.md",
+    "displayName": "Dataflow Connection Reference",
+    "logicalName": "msdyn_dataflowconnectionreference"
+  },
+  {
+    "file": "msdyn_dataflowrefreshhistory.md",
+    "displayName": "DataflowRefreshHistory",
+    "logicalName": "msdyn_dataflowrefreshhistory"
+  },
+  {
+    "file": "msdyn_dataflowtemplate.md",
+    "displayName": "Dataflow Template",
+    "logicalName": "msdyn_dataflowtemplate"
+  },
+  {
+    "file": "msdyn_datalakeds.md",
+    "displayName": "Insights Store Data Source",
+    "logicalName": "msdyn_datalakeds"
+  },
+  {
+    "file": "msdyn_dmsrequest.md",
+    "displayName": "Data Movement Service Request",
+    "logicalName": "msdyn_dmsrequest"
+  },
+  {
+    "file": "msdyn_dmsrequeststatus.md",
+    "displayName": "Data Movement Service Request Status",
+    "logicalName": "msdyn_dmsrequeststatus"
+  },
+  {
+    "file": "msdyn_dmssyncrequest.md",
+    "displayName": "DMS Sync Request",
+    "logicalName": "msdyn_dmssyncrequest"
+  },
+  {
+    "file": "msdyn_dmssyncstatus.md",
+    "displayName": "DMS Sync Status",
+    "logicalName": "msdyn_dmssyncstatus"
+  },
+  {
+    "file": "msdyn_entitylinkchatconfiguration.md",
+    "displayName": "Entity link chat configuration",
+    "logicalName": "msdyn_entitylinkchatconfiguration"
+  },
+  {
+    "file": "msdyn_entityrefreshhistory.md",
+    "displayName": "EntityRefreshHistory",
+    "logicalName": "msdyn_entityrefreshhistory"
+  },
+  {
+    "file": "msdyn_favoriteknowledgearticle.md",
+    "displayName": "Favorite knowledge article",
+    "logicalName": "msdyn_favoriteknowledgearticle"
+  },
+  {
+    "file": "msdyn_federatedarticle.md",
+    "displayName": "Knowledge Federated Article",
+    "logicalName": "msdyn_federatedarticle"
+  },
+  {
+    "file": "msdyn_federatedarticleincident.md",
+    "displayName": "Knowledge Federated Article Incident",
+    "logicalName": "msdyn_federatedarticleincident"
+  },
+  {
+    "file": "msdyn_fileupload.md",
+    "displayName": "File Upload",
+    "logicalName": "msdyn_fileupload"
+  },
+  {
+    "file": "msdyn_flow_actionapprovalmodel.md",
+    "displayName": "Action Approval Model",
+    "logicalName": "msdyn_flow_actionapprovalmodel"
+  },
+  {
+    "file": "msdyn_flow_approval.md",
+    "displayName": "Approval",
+    "logicalName": "msdyn_flow_approval"
+  },
+  {
+    "file": "msdyn_flow_approvalrequest.md",
+    "displayName": "Approval Request",
+    "logicalName": "msdyn_flow_approvalrequest"
+  },
+  {
+    "file": "msdyn_flow_approvalresponse.md",
+    "displayName": "Approval Response",
+    "logicalName": "msdyn_flow_approvalresponse"
+  },
+  {
+    "file": "msdyn_flow_approvalstep.md",
+    "displayName": "Approval Step",
+    "logicalName": "msdyn_flow_approvalstep"
+  },
+  {
+    "file": "msdyn_flow_awaitallactionapprovalmodel.md",
+    "displayName": "Await All Action Approval Model",
+    "logicalName": "msdyn_flow_awaitallactionapprovalmodel"
+  },
+  {
+    "file": "msdyn_flow_awaitallapprovalmodel.md",
+    "displayName": "Await All Approval Model",
+    "logicalName": "msdyn_flow_awaitallapprovalmodel"
+  },
+  {
+    "file": "msdyn_flow_basicapprovalmodel.md",
+    "displayName": "Basic Approval Model Data",
+    "logicalName": "msdyn_flow_basicapprovalmodel"
+  },
+  {
+    "file": "msdyn_flow_flowapproval.md",
+    "displayName": "Flow Approval",
+    "logicalName": "msdyn_flow_flowapproval"
+  },
+  {
+    "file": "msdyn_formmapping.md",
+    "displayName": "Form Mapping",
+    "logicalName": "msdyn_formmapping"
+  },
+  {
+    "file": "msdyn_function.md",
+    "displayName": "Function",
+    "logicalName": "msdyn_function"
+  },
+  {
+    "file": "msdyn_helppage.md",
+    "displayName": "Help Page",
+    "logicalName": "msdyn_helppage"
+  },
+  {
+    "file": "msdyn_historicalcaseharvestbatch.md",
+    "displayName": "msdyn_historicalcaseharvestbatch",
+    "logicalName": "msdyn_historicalcaseharvestbatch"
+  },
+  {
+    "file": "msdyn_historicalcaseharvestrun.md",
+    "displayName": "msdyn_historicalcaseharvestrun",
+    "logicalName": "msdyn_historicalcaseharvestrun"
+  },
+  {
+    "file": "msdyn_insightsstorevirtualentity.md",
+    "displayName": "Insights Store Virtual Entity",
+    "logicalName": "msdyn_insightsstorevirtualentity"
+  },
+  {
+    "file": "msdyn_integratedsearchprovider.md",
+    "displayName": "Integrated search provider",
+    "logicalName": "msdyn_integratedsearchprovider"
+  },
+  {
+    "file": "msdyn_interimupdateknowledgearticle.md",
+    "displayName": "Interim Update Knowledge Article",
+    "logicalName": "msdyn_interimupdateknowledgearticle"
+  },
+  {
+    "file": "msdyn_kalanguagesetting.md",
+    "displayName": "Knowledge article language setting",
+    "logicalName": "msdyn_kalanguagesetting"
+  },
+  {
+    "file": "msdyn_kbattachment.md",
+    "displayName": "Knowledge Article Attachment",
+    "logicalName": "msdyn_kbattachment"
+  },
+  {
+    "file": "msdyn_kmfederatedsearchconfig.md",
+    "displayName": "Search provider",
+    "logicalName": "msdyn_kmfederatedsearchconfig"
+  },
+  {
+    "file": "msdyn_kmpersonalizationsetting.md",
+    "displayName": "Knowledge personalization",
+    "logicalName": "msdyn_kmpersonalizationsetting"
+  },
+  {
+    "file": "msdyn_knowledgearticlecustomentity.md",
+    "displayName": "Knowledge Article Custom Entity",
+    "logicalName": "msdyn_knowledgearticlecustomentity"
+  },
+  {
+    "file": "msdyn_knowledgearticleimage.md",
+    "displayName": "Knowledge Article Image",
+    "logicalName": "msdyn_knowledgearticleimage"
+  },
+  {
+    "file": "msdyn_knowledgearticletemplate.md",
+    "displayName": "Knowledge Article Template",
+    "logicalName": "msdyn_knowledgearticletemplate"
+  },
+  {
+    "file": "msdyn_knowledgeassetconfiguration.md",
+    "displayName": "Knowledge Asset Configuration",
+    "logicalName": "msdyn_knowledgeassetconfiguration"
+  },
+  {
+    "file": "msdyn_knowledgeconfiguration.md",
+    "displayName": "Knowledge Configuration",
+    "logicalName": "msdyn_knowledgeconfiguration"
+  },
+  {
+    "file": "msdyn_knowledgeharvestjobrecord.md",
+    "displayName": "Knowledge Harvest Job Record",
+    "logicalName": "msdyn_knowledgeharvestjobrecord"
+  },
+  {
+    "file": "msdyn_knowledgeinteractioninsight.md",
+    "displayName": "Knowledge Interaction Insight",
+    "logicalName": "msdyn_knowledgeinteractioninsight"
+  },
+  {
+    "file": "msdyn_knowledgemanagementsetting.md",
+    "displayName": "Knowledge Management Setting",
+    "logicalName": "msdyn_knowledgemanagementsetting"
+  },
+  {
+    "file": "msdyn_knowledgepersonalfilter.md",
+    "displayName": "Knowledge search personal filter config",
+    "logicalName": "msdyn_knowledgepersonalfilter"
+  },
+  {
+    "file": "msdyn_knowledgesearchfilter.md",
+    "displayName": "Knowledge search filter",
+    "logicalName": "msdyn_knowledgesearchfilter"
+  },
+  {
+    "file": "msdyn_knowledgesearchinsight.md",
+    "displayName": "Knowledge Search Insight",
+    "logicalName": "msdyn_knowledgesearchinsight"
+  },
+  {
+    "file": "msdyn_mobileapp.md",
+    "displayName": "Mobile App",
+    "logicalName": "msdyn_mobileapp"
+  },
+  {
+    "file": "msdyn_modulerundetail.md",
+    "displayName": "Module Run Detail",
+    "logicalName": "msdyn_modulerundetail"
+  },
+  {
+    "file": "msdyn_nonrelationalds.md",
+    "displayName": "NonRelational Data Source",
+    "logicalName": "msdyn_nonrelationalds"
+  },
+  {
+    "file": "msdyn_odatav4ds.md",
+    "displayName": "OData v4 Data Source",
+    "logicalName": "msdyn_odatav4ds"
+  },
+  {
+    "file": "msdyn_pmanalysishistory.md",
+    "displayName": "PM Analysis History",
+    "logicalName": "msdyn_pmanalysishistory"
+  },
+  {
+    "file": "msdyn_pmbusinessruleautomationconfig.md",
+    "displayName": "PM Business Rule Automation Config",
+    "logicalName": "msdyn_pmbusinessruleautomationconfig"
+  },
+  {
+    "file": "msdyn_pmcalendar.md",
+    "displayName": "PM Calendar",
+    "logicalName": "msdyn_pmcalendar"
+  },
+  {
+    "file": "msdyn_pmcalendarversion.md",
+    "displayName": "PM Calendar Version",
+    "logicalName": "msdyn_pmcalendarversion"
+  },
+  {
+    "file": "msdyn_pminferredtask.md",
+    "displayName": "PM Inferred Task",
+    "logicalName": "msdyn_pminferredtask"
+  },
+  {
+    "file": "msdyn_pmprocessextendedmetadataversion.md",
+    "displayName": "PM Process Extended Metadata Version",
+    "logicalName": "msdyn_pmprocessextendedmetadataversion"
+  },
+  {
+    "file": "msdyn_pmprocesstemplate.md",
+    "displayName": "PM Process Template",
+    "logicalName": "msdyn_pmprocesstemplate"
+  },
+  {
+    "file": "msdyn_pmprocessusersettings.md",
+    "displayName": "PM Process User Settings",
+    "logicalName": "msdyn_pmprocessusersettings"
+  },
+  {
+    "file": "msdyn_pmprocessversion.md",
+    "displayName": "PM Process Version",
+    "logicalName": "msdyn_pmprocessversion"
+  },
+  {
+    "file": "msdyn_pmrecording.md",
+    "displayName": "PM Recording",
+    "logicalName": "msdyn_pmrecording"
+  },
+  {
+    "file": "msdyn_pmsimulation.md",
+    "displayName": "PM Simulation",
+    "logicalName": "msdyn_pmsimulation"
+  },
+  {
+    "file": "msdyn_pmtab.md",
+    "displayName": "PM Tab",
+    "logicalName": "msdyn_pmtab"
+  },
+  {
+    "file": "msdyn_pmtemplate.md",
+    "displayName": "PM Template",
+    "logicalName": "msdyn_pmtemplate"
+  },
+  {
+    "file": "msdyn_pmview.md",
+    "displayName": "PM View",
+    "logicalName": "msdyn_pmview"
+  },
+  {
+    "file": "msdyn_qna.md",
+    "displayName": "QnA",
+    "logicalName": "msdyn_qna"
+  },
+  {
+    "file": "msdyn_richtextfile.md",
+    "displayName": "Rich Text Attachment",
+    "logicalName": "msdyn_richtextfile"
+  },
+  {
+    "file": "msdyn_salesforcestructuredobject.md",
+    "displayName": "Salesforce Structured Object",
+    "logicalName": "msdyn_salesforcestructuredobject"
+  },
+  {
+    "file": "msdyn_salesforcestructuredqnaconfig.md",
+    "displayName": "Salesforce Structured QnA Config",
+    "logicalName": "msdyn_salesforcestructuredqnaconfig"
+  },
+  {
+    "file": "msdyn_schedule.md",
+    "displayName": "Schedule",
+    "logicalName": "msdyn_schedule"
+  },
+  {
+    "file": "msdyn_serviceconfiguration.md",
+    "displayName": "Service Configuration",
+    "logicalName": "msdyn_serviceconfiguration"
+  },
+  {
+    "file": "msdyn_slakpi.md",
+    "displayName": "SLA KPI",
+    "logicalName": "msdyn_slakpi"
+  },
+  {
+    "file": "msdyn_solutionhealthrule.md",
+    "displayName": "Solution Health Rule",
+    "logicalName": "msdyn_solutionhealthrule"
+  },
+  {
+    "file": "msdyn_solutionhealthruleargument.md",
+    "displayName": "Solution Health Rule Argument",
+    "logicalName": "msdyn_solutionhealthruleargument"
+  },
+  {
+    "file": "msdyn_solutionhealthruleset.md",
+    "displayName": "Solution Health Rule Set",
+    "logicalName": "msdyn_solutionhealthruleset"
+  },
+  {
+    "file": "msdyn_solutionhistory.md",
+    "displayName": "Solution History",
+    "logicalName": "msdyn_solutionhistory"
+  },
+  {
+    "file": "msdyn_solutionhistorydatasource.md",
+    "displayName": "Solution History Data Source",
+    "logicalName": "msdyn_solutionhistorydatasource"
+  },
+  {
+    "file": "msdyn_timelinepin.md",
+    "displayName": "Timeline Pin",
+    "logicalName": "msdyn_timelinepin"
+  },
+  {
+    "file": "msdyn_tour.md",
+    "displayName": "Tour",
+    "logicalName": "msdyn_tour"
+  },
+  {
+    "file": "msdyn_virtualtablecolumncandidate.md",
+    "displayName": "Virtual Table Column Candidate",
+    "logicalName": "msdyn_virtualtablecolumncandidate"
+  },
+  {
+    "file": "msdyn_workflowactionstatus.md",
+    "displayName": "Workflow Action Status",
+    "logicalName": "msdyn_workflowactionstatus"
+  },
+  {
+    "file": "msdynce_botcontent.md",
+    "displayName": "BotContent",
+    "logicalName": "msdynce_botcontent"
+  },
+  {
+    "file": "msgraphresourcetosubscription.md",
+    "displayName": "Ms Graph Resource To Subscription",
+    "logicalName": "msgraphresourcetosubscription"
+  },
+  {
+    "file": "mspcat_catalogsubmissionfiles.md",
+    "displayName": "Catalog Submission Files",
+    "logicalName": "mspcat_catalogsubmissionfiles"
+  },
+  {
+    "file": "mspcat_packagestore.md",
+    "displayName": "Package Submission Store",
+    "logicalName": "mspcat_packagestore"
+  },
+  {
+    "file": "mspp_adplacement.md",
+    "displayName": "Ad Placement",
+    "logicalName": "mspp_adplacement"
+  },
+  {
+    "file": "mspp_columnpermission.md",
+    "displayName": "Column Permission",
+    "logicalName": "mspp_columnpermission"
+  },
+  {
+    "file": "mspp_columnpermissionprofile.md",
+    "displayName": "Column Permission Profile",
+    "logicalName": "mspp_columnpermissionprofile"
+  },
+  {
+    "file": "mspp_contentsnippet.md",
+    "displayName": "Content Snippet",
+    "logicalName": "mspp_contentsnippet"
+  },
+  {
+    "file": "mspp_entityform.md",
+    "displayName": "Basic Form",
+    "logicalName": "mspp_entityform"
+  },
+  {
+    "file": "mspp_entityformmetadata.md",
+    "displayName": "Basic Form Metadata",
+    "logicalName": "mspp_entityformmetadata"
+  },
+  {
+    "file": "mspp_entitylist.md",
+    "displayName": "List",
+    "logicalName": "mspp_entitylist"
+  },
+  {
+    "file": "mspp_entitypermission.md",
+    "displayName": "Table Permission",
+    "logicalName": "mspp_entitypermission"
+  },
+  {
+    "file": "mspp_pagetemplate.md",
+    "displayName": "Page Template",
+    "logicalName": "mspp_pagetemplate"
+  },
+  {
+    "file": "mspp_pollplacement.md",
+    "displayName": "Poll Placement",
+    "logicalName": "mspp_pollplacement"
+  },
+  {
+    "file": "mspp_powerpagescoreentityds.md",
+    "displayName": "Power Pages Core Entity DS",
+    "logicalName": "mspp_powerpagescoreentityds"
+  },
+  {
+    "file": "mspp_publishingstate.md",
+    "displayName": "Publishing State",
+    "logicalName": "mspp_publishingstate"
+  },
+  {
+    "file": "mspp_publishingstatetransitionrule.md",
+    "displayName": "Publishing State Transition Rule",
+    "logicalName": "mspp_publishingstatetransitionrule"
+  },
+  {
+    "file": "mspp_redirect.md",
+    "displayName": "Redirect",
+    "logicalName": "mspp_redirect"
+  },
+  {
+    "file": "mspp_shortcut.md",
+    "displayName": "Shortcut",
+    "logicalName": "mspp_shortcut"
+  },
+  {
+    "file": "mspp_sitemarker.md",
+    "displayName": "Site Marker",
+    "logicalName": "mspp_sitemarker"
+  },
+  {
+    "file": "mspp_sitesetting.md",
+    "displayName": "Site Setting",
+    "logicalName": "mspp_sitesetting"
+  },
+  {
+    "file": "mspp_webfile.md",
+    "displayName": "Web File",
+    "logicalName": "mspp_webfile"
+  },
+  {
+    "file": "mspp_webform.md",
+    "displayName": "Multistep Form",
+    "logicalName": "mspp_webform"
+  },
+  {
+    "file": "mspp_webformmetadata.md",
+    "displayName": "Multistep Form Metadata",
+    "logicalName": "mspp_webformmetadata"
+  },
+  {
+    "file": "mspp_webformstep.md",
+    "displayName": "Form Step",
+    "logicalName": "mspp_webformstep"
+  },
+  {
+    "file": "mspp_weblink.md",
+    "displayName": "Web Link",
+    "logicalName": "mspp_weblink"
+  },
+  {
+    "file": "mspp_weblinkset.md",
+    "displayName": "Web Link Set",
+    "logicalName": "mspp_weblinkset"
+  },
+  {
+    "file": "mspp_webpage.md",
+    "displayName": "Web Page",
+    "logicalName": "mspp_webpage"
+  },
+  {
+    "file": "mspp_webpageaccesscontrolrule.md",
+    "displayName": "Web Page Access Control Rule",
+    "logicalName": "mspp_webpageaccesscontrolrule"
+  },
+  {
+    "file": "mspp_webrole.md",
+    "displayName": "Web Role",
+    "logicalName": "mspp_webrole"
+  },
+  {
+    "file": "mspp_website.md",
+    "displayName": "Website",
+    "logicalName": "mspp_website"
+  },
+  {
+    "file": "mspp_websiteaccess.md",
+    "displayName": "Website Access",
+    "logicalName": "mspp_websiteaccess"
+  },
+  {
+    "file": "mspp_websitelanguage.md",
+    "displayName": "Website Language",
+    "logicalName": "mspp_websitelanguage"
+  },
+  {
+    "file": "mspp_webtemplate.md",
+    "displayName": "Web Template",
+    "logicalName": "mspp_webtemplate"
+  },
+  {
+    "file": "navigationsetting.md",
+    "displayName": "Navigation Setting",
+    "logicalName": "navigationsetting"
+  },
+  {
+    "file": "newprocess.md",
+    "displayName": "New Process",
+    "logicalName": "newprocess"
+  },
+  {
+    "file": "nlsqregistration.md",
+    "displayName": "NL2SQ Registration Information",
+    "logicalName": "nlsqregistration"
+  },
+  {
+    "file": "officegraphdocument.md",
+    "displayName": "Office Graph Document",
+    "logicalName": "officegraphdocument"
+  },
+  {
+    "file": "optionset.md",
+    "displayName": "OptionSet",
+    "logicalName": "optionset"
+  },
+  {
+    "file": "organization.md",
+    "displayName": "Organization",
+    "logicalName": "organization"
+  },
+  {
+    "file": "organizationdatasyncfnostate.md",
+    "displayName": "OrganizationDataSyncFnoState",
+    "logicalName": "organizationdatasyncfnostate"
+  },
+  {
+    "file": "organizationdatasyncstate.md",
+    "displayName": "OrganizationDataSyncState",
+    "logicalName": "organizationdatasyncstate"
+  },
+  {
+    "file": "organizationdatasyncsubscription.md",
+    "displayName": "OrganizationDataSyncSubscription",
+    "logicalName": "organizationdatasyncsubscription"
+  },
+  {
+    "file": "organizationdatasyncsubscriptionentity.md",
+    "displayName": "OrganizationDataSyncSubscriptionEntity",
+    "logicalName": "organizationdatasyncsubscriptionentity"
+  },
+  {
+    "file": "organizationdatasyncsubscriptionfnotable.md",
+    "displayName": "OrganizationDataSyncSubscriptionFnoTable",
+    "logicalName": "organizationdatasyncsubscriptionfnotable"
+  },
+  {
+    "file": "owner.md",
+    "displayName": "Owner",
+    "logicalName": "owner"
+  },
+  {
+    "file": "ownermapping.md",
+    "displayName": "Owner Mapping",
+    "logicalName": "ownermapping"
+  },
+  {
+    "file": "package.md",
+    "displayName": "Package",
+    "logicalName": "package"
+  },
+  {
+    "file": "packagehistory.md",
+    "displayName": "Package History",
+    "logicalName": "packagehistory"
+  },
+  {
+    "file": "personaldocumenttemplate.md",
+    "displayName": "Personal Document Template",
+    "logicalName": "personaldocumenttemplate"
+  },
+  {
+    "file": "phonecall.md",
+    "displayName": "Phone Call",
+    "logicalName": "phonecall"
+  },
+  {
+    "file": "picklistmapping.md",
+    "displayName": "List Value Mapping",
+    "logicalName": "picklistmapping"
+  },
+  {
+    "file": "plannerbusinessscenario.md",
+    "displayName": "Planner Business Scenario",
+    "logicalName": "plannerbusinessscenario"
+  },
+  {
+    "file": "plannersyncaction.md",
+    "displayName": "Planner Sync Action",
+    "logicalName": "plannersyncaction"
+  },
+  {
+    "file": "plugin.md",
+    "displayName": "Plug-in",
+    "logicalName": "plugin"
+  },
+  {
+    "file": "pluginassembly.md",
+    "displayName": "Plug-in Assembly",
+    "logicalName": "pluginassembly"
+  },
+  {
+    "file": "pluginpackage.md",
+    "displayName": "Plugin Package",
+    "logicalName": "pluginpackage"
+  },
+  {
+    "file": "plugintracelog.md",
+    "displayName": "Plug-in Trace Log",
+    "logicalName": "plugintracelog"
+  },
+  {
+    "file": "plugintype.md",
+    "displayName": "Plug-in Type",
+    "logicalName": "plugintype"
+  },
+  {
+    "file": "plugintypestatistic.md",
+    "displayName": "Plug-in Type Statistic",
+    "logicalName": "plugintypestatistic"
+  },
+  {
+    "file": "position.md",
+    "displayName": "Position",
+    "logicalName": "position"
+  },
+  {
+    "file": "post.md",
+    "displayName": "Post",
+    "logicalName": "post"
+  },
+  {
+    "file": "postcomment.md",
+    "displayName": "Comment",
+    "logicalName": "postcomment"
+  },
+  {
+    "file": "postfollow.md",
+    "displayName": "Follow",
+    "logicalName": "postfollow"
+  },
+  {
+    "file": "postlike.md",
+    "displayName": "Like",
+    "logicalName": "postlike"
+  },
+  {
+    "file": "postregarding.md",
+    "displayName": "Post Regarding",
+    "logicalName": "postregarding"
+  },
+  {
+    "file": "powerbidataset.md",
+    "displayName": "Power BI Dataset",
+    "logicalName": "powerbidataset"
+  },
+  {
+    "file": "powerbidatasetapdx.md",
+    "displayName": "powerbidatasetapdx",
+    "logicalName": "powerbidatasetapdx"
+  },
+  {
+    "file": "powerbimashupparameter.md",
+    "displayName": "Power BI Mashup Parameter",
+    "logicalName": "powerbimashupparameter"
+  },
+  {
+    "file": "powerbireport.md",
+    "displayName": "Power BI Report",
+    "logicalName": "powerbireport"
+  },
+  {
+    "file": "powerbireportapdx.md",
+    "displayName": "powerbireportapdx",
+    "logicalName": "powerbireportapdx"
+  },
+  {
+    "file": "powerfxrule.md",
+    "displayName": "PowerfxRule",
+    "logicalName": "powerfxrule"
+  },
+  {
+    "file": "powerpagecomponent.md",
+    "displayName": "Site Component",
+    "logicalName": "powerpagecomponent"
+  },
+  {
+    "file": "powerpagesddosalert.md",
+    "displayName": "PowerPagesDDOSAlert",
+    "logicalName": "powerpagesddosalert"
+  },
+  {
+    "file": "powerpagesite.md",
+    "displayName": "Site",
+    "logicalName": "powerpagesite"
+  },
+  {
+    "file": "powerpagesitelanguage.md",
+    "displayName": "Site Language",
+    "logicalName": "powerpagesitelanguage"
+  },
+  {
+    "file": "powerpagesitepublished.md",
+    "displayName": "Power Pages Site Published",
+    "logicalName": "powerpagesitepublished"
+  },
+  {
+    "file": "powerpageslog.md",
+    "displayName": "Power Pages Log",
+    "logicalName": "powerpageslog"
+  },
+  {
+    "file": "powerpagesmanagedidentity.md",
+    "displayName": "PowerPagesManagedIdentity",
+    "logicalName": "powerpagesmanagedidentity"
+  },
+  {
+    "file": "powerpagesscanreport.md",
+    "displayName": "Power Pages Scan Report",
+    "logicalName": "powerpagesscanreport"
+  },
+  {
+    "file": "powerpagessiteaifeedback.md",
+    "displayName": "Power Pages Site AI Feedback",
+    "logicalName": "powerpagessiteaifeedback"
+  },
+  {
+    "file": "powerpagessourcefile.md",
+    "displayName": "Site Source File",
+    "logicalName": "powerpagessourcefile"
+  },
+  {
+    "file": "principalobjectattributeaccess.md",
+    "displayName": "Field Sharing",
+    "logicalName": "principalobjectattributeaccess"
+  },
+  {
+    "file": "privilege.md",
+    "displayName": "Privilege",
+    "logicalName": "privilege"
+  },
+  {
+    "file": "privilegecheckerlog.md",
+    "displayName": "Privilege Checker Log",
+    "logicalName": "privilegecheckerlog"
+  },
+  {
+    "file": "privilegecheckerrun.md",
+    "displayName": "Privilege Checker Run",
+    "logicalName": "privilegecheckerrun"
+  },
+  {
+    "file": "privilegesremovalsetting.md",
+    "displayName": "Privileges Removal Setting",
+    "logicalName": "privilegesremovalsetting"
+  },
+  {
+    "file": "processsession.md",
+    "displayName": "Process Session",
+    "logicalName": "processsession"
+  },
+  {
+    "file": "processstage.md",
+    "displayName": "Process Stage",
+    "logicalName": "processstage"
+  },
+  {
+    "file": "processstageparameter.md",
+    "displayName": "ProcessStageParameter",
+    "logicalName": "processstageparameter"
+  },
+  {
+    "file": "processtrigger.md",
+    "displayName": "Process Trigger",
+    "logicalName": "processtrigger"
+  },
+  {
+    "file": "provisionlanguageforuser.md",
+    "displayName": "ProvisionLanguageForUser",
+    "logicalName": "provisionlanguageforuser"
+  },
+  {
+    "file": "publisher.md",
+    "displayName": "Publisher",
+    "logicalName": "publisher"
+  },
+  {
+    "file": "publisheraddress.md",
+    "displayName": "Publisher Address",
+    "logicalName": "publisheraddress"
+  },
+  {
+    "file": "purviewlabelinfo.md",
+    "displayName": "Purview Label Info",
+    "logicalName": "purviewlabelinfo"
+  },
+  {
+    "file": "purviewlabelsynccache.md",
+    "displayName": "Purview Label Sync Cache",
+    "logicalName": "purviewlabelsynccache"
+  },
+  {
+    "file": "quarterlyfiscalcalendar.md",
+    "displayName": "Quarterly Fiscal Calendar",
+    "logicalName": "quarterlyfiscalcalendar"
+  },
+  {
+    "file": "queue.md",
+    "displayName": "Queue",
+    "logicalName": "queue"
+  },
+  {
+    "file": "queueitem.md",
+    "displayName": "Queue Item",
+    "logicalName": "queueitem"
+  },
+  {
+    "file": "recentlyused.md",
+    "displayName": "Recently Used",
+    "logicalName": "recentlyused"
+  },
+  {
+    "file": "recommendeddocument.md",
+    "displayName": "Document Suggestions",
+    "logicalName": "recommendeddocument"
+  },
+  {
+    "file": "recordfilter.md",
+    "displayName": "Record Filter",
+    "logicalName": "recordfilter"
+  },
+  {
+    "file": "recurrencerule.md",
+    "displayName": "Recurrence Rule",
+    "logicalName": "recurrencerule"
+  },
+  {
+    "file": "recurringappointmentmaster.md",
+    "displayName": "Recurring Appointment",
+    "logicalName": "recurringappointmentmaster"
+  },
+  {
+    "file": "recyclebinconfig.md",
+    "displayName": "Restore Deleted Records Configuration",
+    "logicalName": "recyclebinconfig"
+  },
+  {
+    "file": "relationship.md",
+    "displayName": "Relationship Entity",
+    "logicalName": "relationship"
+  },
+  {
+    "file": "relationshipattribute.md",
+    "displayName": "Relationship Attribute",
+    "logicalName": "relationshipattribute"
+  },
+  {
+    "file": "report.md",
+    "displayName": "Report",
+    "logicalName": "report"
+  },
+  {
+    "file": "reportcategory.md",
+    "displayName": "Report Related Category",
+    "logicalName": "reportcategory"
+  },
+  {
+    "file": "reportparameter.md",
+    "displayName": "Report Parameter",
+    "logicalName": "reportparameter"
+  },
+  {
+    "file": "retaineddataexcel.md",
+    "displayName": "RetainedData Excel",
+    "logicalName": "retaineddataexcel"
+  },
+  {
+    "file": "retentionconfig.md",
+    "displayName": "RetentionConfig",
+    "logicalName": "retentionconfig"
+  },
+  {
+    "file": "retentionfailuredetail.md",
+    "displayName": "RetentionFailureDetail",
+    "logicalName": "retentionfailuredetail"
+  },
+  {
+    "file": "retentionoperation.md",
+    "displayName": "RetentionOperation",
+    "logicalName": "retentionoperation"
+  },
+  {
+    "file": "retentionoperationdetail.md",
+    "displayName": "RetentionOperationDetail",
+    "logicalName": "retentionoperationdetail"
+  },
+  {
+    "file": "retentionsuccessdetail.md",
+    "displayName": "RetentionSuccessDetail",
+    "logicalName": "retentionsuccessdetail"
+  },
+  {
+    "file": "ribbonmetadatatoprocess.md",
+    "displayName": "Ribbon Metadata To Process",
+    "logicalName": "ribbonmetadatatoprocess"
+  },
+  {
+    "file": "role.md",
+    "displayName": "Security Role",
+    "logicalName": "role"
+  },
+  {
+    "file": "roleeditorlayout.md",
+    "displayName": "RoleEditorLayout",
+    "logicalName": "roleeditorlayout"
+  },
+  {
+    "file": "roletemplate.md",
+    "displayName": "Role Template",
+    "logicalName": "roletemplate"
+  },
+  {
+    "file": "rollupfield.md",
+    "displayName": "Rollup Field",
+    "logicalName": "rollupfield"
+  },
+  {
+    "file": "runtimedependency.md",
+    "displayName": "RuntimeDependency",
+    "logicalName": "runtimedependency"
+  },
+  {
+    "file": "sa_suggestedaction.md",
+    "displayName": "Suggested Action",
+    "logicalName": "sa_suggestedaction"
+  },
+  {
+    "file": "sa_suggestedactioncriteria.md",
+    "displayName": "Suggested Action Criteria",
+    "logicalName": "sa_suggestedactioncriteria"
+  },
+  {
+    "file": "savedquery.md",
+    "displayName": "View",
+    "logicalName": "savedquery"
+  },
+  {
+    "file": "savedqueryvisualization.md",
+    "displayName": "System Chart",
+    "logicalName": "savedqueryvisualization"
+  },
+  {
+    "file": "savingrule.md",
+    "displayName": "Saving Rule",
+    "logicalName": "savingrule"
+  },
+  {
+    "file": "sdkmessage.md",
+    "displayName": "Sdk Message",
+    "logicalName": "sdkmessage"
+  },
+  {
+    "file": "sdkmessagefilter.md",
+    "displayName": "Sdk Message Filter",
+    "logicalName": "sdkmessagefilter"
+  },
+  {
+    "file": "sdkmessageprocessingstep.md",
+    "displayName": "Sdk Message Processing Step",
+    "logicalName": "sdkmessageprocessingstep"
+  },
+  {
+    "file": "sdkmessageprocessingstepimage.md",
+    "displayName": "Sdk Message Processing Step Image",
+    "logicalName": "sdkmessageprocessingstepimage"
+  },
+  {
+    "file": "sdkmessageprocessingstepsecureconfig.md",
+    "displayName": "Sdk Message Processing Step Secure Configuration",
+    "logicalName": "sdkmessageprocessingstepsecureconfig"
+  },
+  {
+    "file": "searchattributesettings.md",
+    "displayName": "SearchAttributeSettings",
+    "logicalName": "searchattributesettings"
+  },
+  {
+    "file": "searchcustomanalyzer.md",
+    "displayName": "SearchCustomAnalyzer",
+    "logicalName": "searchcustomanalyzer"
+  },
+  {
+    "file": "searchrelationshipsettings.md",
+    "displayName": "SearchRelationshipSettings",
+    "logicalName": "searchrelationshipsettings"
+  },
+  {
+    "file": "searchresultscache.md",
+    "displayName": "SearchResultsCache",
+    "logicalName": "searchresultscache"
+  },
+  {
+    "file": "searchtelemetry.md",
+    "displayName": "Search Telemetry",
+    "logicalName": "searchtelemetry"
+  },
+  {
+    "file": "semiannualfiscalcalendar.md",
+    "displayName": "Semiannual Fiscal Calendar",
+    "logicalName": "semiannualfiscalcalendar"
+  },
+  {
+    "file": "sensitivitylabel.md",
+    "displayName": "Sensitivity Label",
+    "logicalName": "sensitivitylabel"
+  },
+  {
+    "file": "sensitivitylabelattributemapping.md",
+    "displayName": "Sensitivity Label Attribute Mapping",
+    "logicalName": "sensitivitylabelattributemapping"
+  },
+  {
+    "file": "serviceendpoint.md",
+    "displayName": "Service Endpoint",
+    "logicalName": "serviceendpoint"
+  },
+  {
+    "file": "serviceplan.md",
+    "displayName": "Service Plan",
+    "logicalName": "serviceplan"
+  },
+  {
+    "file": "serviceplanmapping.md",
+    "displayName": "Service Plan Mapping",
+    "logicalName": "serviceplanmapping"
+  },
+  {
+    "file": "sharedlinksetting.md",
+    "displayName": "Shared Link Setting",
+    "logicalName": "sharedlinksetting"
+  },
+  {
+    "file": "sharedobject.md",
+    "displayName": "Shared Object",
+    "logicalName": "sharedobject"
+  },
+  {
+    "file": "sharedworkspace.md",
+    "displayName": "Shared Workspace",
+    "logicalName": "sharedworkspace"
+  },
+  {
+    "file": "sharedworkspaceaccesstoken2.md",
+    "displayName": "Shared Workspace Access Token",
+    "logicalName": "sharedworkspaceaccesstoken2"
+  },
+  {
+    "file": "sharedworkspacepool.md",
+    "displayName": "Shared Workspace Pool",
+    "logicalName": "sharedworkspacepool"
+  },
+  {
+    "file": "sharepointdocumentlocation.md",
+    "displayName": "Document Location",
+    "logicalName": "sharepointdocumentlocation"
+  },
+  {
+    "file": "sharepointmanagedidentity.md",
+    "displayName": "SharePoint Managed Identity",
+    "logicalName": "sharepointmanagedidentity"
+  },
+  {
+    "file": "sharepointsite.md",
+    "displayName": "SharePoint Site",
+    "logicalName": "sharepointsite"
+  },
+  {
+    "file": "sideloadedaiplugin.md",
+    "displayName": "SideloadedAIPlugin",
+    "logicalName": "sideloadedaiplugin"
+  },
+  {
+    "file": "signal.md",
+    "displayName": "signal",
+    "logicalName": "signal"
+  },
+  {
+    "file": "similarityrule.md",
+    "displayName": "Similarity Rule",
+    "logicalName": "similarityrule"
+  },
+  {
+    "file": "sitemap.md",
+    "displayName": "Site Map",
+    "logicalName": "sitemap"
+  },
+  {
+    "file": "sla.md",
+    "displayName": "SLA",
+    "logicalName": "sla"
+  },
+  {
+    "file": "slaitem.md",
+    "displayName": "SLA Item",
+    "logicalName": "slaitem"
+  },
+  {
+    "file": "slakpiinstance.md",
+    "displayName": "SLA KPI Instance",
+    "logicalName": "slakpiinstance"
+  },
+  {
+    "file": "socialactivity.md",
+    "displayName": "Social Activity",
+    "logicalName": "socialactivity"
+  },
+  {
+    "file": "socialprofile.md",
+    "displayName": "Social Profile",
+    "logicalName": "socialprofile"
+  },
+  {
+    "file": "solution.md",
+    "displayName": "Solution",
+    "logicalName": "solution"
+  },
+  {
+    "file": "solutioncomponent.md",
+    "displayName": "Solution Component",
+    "logicalName": "solutioncomponent"
+  },
+  {
+    "file": "solutioncomponentattributeconfiguration.md",
+    "displayName": "Solution Component Attribute Configuration",
+    "logicalName": "solutioncomponentattributeconfiguration"
+  },
+  {
+    "file": "solutioncomponentbatchconfiguration.md",
+    "displayName": "Solution Component Batch Configuration",
+    "logicalName": "solutioncomponentbatchconfiguration"
+  },
+  {
+    "file": "solutioncomponentconfiguration.md",
+    "displayName": "Solution Component Configuration",
+    "logicalName": "solutioncomponentconfiguration"
+  },
+  {
+    "file": "solutioncomponentrelationshipconfiguration.md",
+    "displayName": "Solution Component Relationship Configuration",
+    "logicalName": "solutioncomponentrelationshipconfiguration"
+  },
+  {
+    "file": "solutionhistorydata.md",
+    "displayName": "SolutionHistoryData",
+    "logicalName": "solutionhistorydata"
+  },
+  {
+    "file": "sourcecontrolbranchconfiguration.md",
+    "displayName": "Source Control Branch Configuration",
+    "logicalName": "sourcecontrolbranchconfiguration"
+  },
+  {
+    "file": "sourcecontrolcomponent.md",
+    "displayName": "Source Control Component",
+    "logicalName": "sourcecontrolcomponent"
+  },
+  {
+    "file": "sourcecontrolcomponentpayload.md",
+    "displayName": "Source Control Component Payload",
+    "logicalName": "sourcecontrolcomponentpayload"
+  },
+  {
+    "file": "sourcecontrolconfiguration.md",
+    "displayName": "Source Control Configuration",
+    "logicalName": "sourcecontrolconfiguration"
+  },
+  {
+    "file": "stagedattributelookupvalue.md",
+    "displayName": "Staged attribute lookup value",
+    "logicalName": "stagedattributelookupvalue"
+  },
+  {
+    "file": "stagedattributepicklistvalue.md",
+    "displayName": "Staged attribute picklist value",
+    "logicalName": "stagedattributepicklistvalue"
+  },
+  {
+    "file": "stagedentity.md",
+    "displayName": "Staged Entity",
+    "logicalName": "stagedentity"
+  },
+  {
+    "file": "stagedentityattribute.md",
+    "displayName": "Staged Entity Attribute",
+    "logicalName": "stagedentityattribute"
+  },
+  {
+    "file": "stagedentityrelationship.md",
+    "displayName": "Staged entity relationship",
+    "logicalName": "stagedentityrelationship"
+  },
+  {
+    "file": "stagedentityrelationshiprelationships.md",
+    "displayName": "Staged entity relationship relationships",
+    "logicalName": "stagedentityrelationshiprelationships"
+  },
+  {
+    "file": "stagedentityrelationshiprole.md",
+    "displayName": "Staged entity relationship role",
+    "logicalName": "stagedentityrelationshiprole"
+  },
+  {
+    "file": "stagedmetadataasyncoperation.md",
+    "displayName": "Staged Metadata Async Operation",
+    "logicalName": "stagedmetadataasyncoperation"
+  },
+  {
+    "file": "stagedoptionset.md",
+    "displayName": "Staged optionset",
+    "logicalName": "stagedoptionset"
+  },
+  {
+    "file": "stagedrelationship.md",
+    "displayName": "Staged relationship",
+    "logicalName": "stagedrelationship"
+  },
+  {
+    "file": "stagedrelationshipextracondition.md",
+    "displayName": "Staged relationship",
+    "logicalName": "stagedrelationshipextracondition"
+  },
+  {
+    "file": "stagedsourcecontrolcomponent.md",
+    "displayName": "Staged Source Control Component",
+    "logicalName": "stagedsourcecontrolcomponent"
+  },
+  {
+    "file": "stagedviewattribute.md",
+    "displayName": "Staged relationship",
+    "logicalName": "stagedviewattribute"
+  },
+  {
+    "file": "stagesolutionupload.md",
+    "displayName": "StageSolutionUpload",
+    "logicalName": "stagesolutionupload"
+  },
+  {
+    "file": "subject.md",
+    "displayName": "Subject",
+    "logicalName": "subject"
+  },
+  {
+    "file": "subscriptionmanuallytrackedobject.md",
+    "displayName": "Subscription Manually Tracked Object",
+    "logicalName": "subscriptionmanuallytrackedobject"
+  },
+  {
+    "file": "subscriptionstatisticsoffline.md",
+    "displayName": "Subscription Statistic Offline",
+    "logicalName": "subscriptionstatisticsoffline"
+  },
+  {
+    "file": "subscriptionstatisticsoutlook.md",
+    "displayName": "Subscription Statistic Outlook",
+    "logicalName": "subscriptionstatisticsoutlook"
+  },
+  {
+    "file": "subscriptionsyncentryoffline.md",
+    "displayName": "Subscription Sync Entry Offline",
+    "logicalName": "subscriptionsyncentryoffline"
+  },
+  {
+    "file": "subscriptionsyncentryoutlook.md",
+    "displayName": "Subscription Sync Entry Outlook",
+    "logicalName": "subscriptionsyncentryoutlook"
+  },
+  {
+    "file": "supportusertable.md",
+    "displayName": "SupportUserTable",
+    "logicalName": "supportusertable"
+  },
+  {
+    "file": "synapsedatabase.md",
+    "displayName": "Synapse Database",
+    "logicalName": "synapsedatabase"
+  },
+  {
+    "file": "synapselinkexternaltablestate.md",
+    "displayName": "Synapse Link External Table State",
+    "logicalName": "synapselinkexternaltablestate"
+  },
+  {
+    "file": "synapselinkprofile.md",
+    "displayName": "Synapse Link Profile",
+    "logicalName": "synapselinkprofile"
+  },
+  {
+    "file": "synapselinkprofileentity.md",
+    "displayName": "Synapse Link Profile Entity",
+    "logicalName": "synapselinkprofileentity"
+  },
+  {
+    "file": "synapselinkprofileentitystate.md",
+    "displayName": "Synapse Link Profile Entity State",
+    "logicalName": "synapselinkprofileentitystate"
+  },
+  {
+    "file": "synapselinkschedule.md",
+    "displayName": "Synapse Link Schedule",
+    "logicalName": "synapselinkschedule"
+  },
+  {
+    "file": "syncerror.md",
+    "displayName": "Sync Error",
+    "logicalName": "syncerror"
+  },
+  {
+    "file": "systemform.md",
+    "displayName": "System Form",
+    "logicalName": "systemform"
+  },
+  {
+    "file": "systemuser.md",
+    "displayName": "User",
+    "logicalName": "systemuser"
+  },
+  {
+    "file": "systemuserauthorizationchangetracker.md",
+    "displayName": "SystemUserAuthorizationChangeTracker",
+    "logicalName": "systemuserauthorizationchangetracker"
+  },
+  {
+    "file": "tag.md",
+    "displayName": "Tag",
+    "logicalName": "tag"
+  },
+  {
+    "file": "taggedflowsession.md",
+    "displayName": "Tagged Flow Session",
+    "logicalName": "taggedflowsession"
+  },
+  {
+    "file": "taggedprocess.md",
+    "displayName": "Tagged Process",
+    "logicalName": "taggedprocess"
+  },
+  {
+    "file": "task.md",
+    "displayName": "Task",
+    "logicalName": "task"
+  },
+  {
+    "file": "team.md",
+    "displayName": "Team",
+    "logicalName": "team"
+  },
+  {
+    "file": "teammobileofflineprofilemembership.md",
+    "displayName": "TeamMobileOfflineProfileMembership",
+    "logicalName": "teammobileofflineprofilemembership"
+  },
+  {
+    "file": "teamtemplate.md",
+    "displayName": "Team template",
+    "logicalName": "teamtemplate"
+  },
+  {
+    "file": "template.md",
+    "displayName": "Email Template",
+    "logicalName": "template"
+  },
+  {
+    "file": "territory.md",
+    "displayName": "Territory",
+    "logicalName": "territory"
+  },
+  {
+    "file": "textanalyticsentitymapping.md",
+    "displayName": "Text Analytics Entity Mapping",
+    "logicalName": "textanalyticsentitymapping"
+  },
+  {
+    "file": "textdatarecordsindexingstatus.md",
+    "displayName": "TextDataRecordsIndexingStatus",
+    "logicalName": "textdatarecordsindexingstatus"
+  },
+  {
+    "file": "theme.md",
+    "displayName": "Theme",
+    "logicalName": "theme"
+  },
+  {
+    "file": "timestampdatemapping.md",
+    "displayName": "Time Stamp Date Mapping",
+    "logicalName": "timestampdatemapping"
+  },
+  {
+    "file": "timezonedefinition.md",
+    "displayName": "Time Zone Definition",
+    "logicalName": "timezonedefinition"
+  },
+  {
+    "file": "timezonelocalizedname.md",
+    "displayName": "Time Zone Localized Name",
+    "logicalName": "timezonelocalizedname"
+  },
+  {
+    "file": "timezonerule.md",
+    "displayName": "Time Zone Rule",
+    "logicalName": "timezonerule"
+  },
+  {
+    "file": "tracelog.md",
+    "displayName": "Trace",
+    "logicalName": "tracelog"
+  },
+  {
+    "file": "trait.md",
+    "displayName": "trait",
+    "logicalName": "trait"
+  },
+  {
+    "file": "transactioncurrency.md",
+    "displayName": "Currency",
+    "logicalName": "transactioncurrency"
+  },
+  {
+    "file": "transformationmapping.md",
+    "displayName": "Transformation Mapping",
+    "logicalName": "transformationmapping"
+  },
+  {
+    "file": "transformationparametermapping.md",
+    "displayName": "Transformation Parameter Mapping",
+    "logicalName": "transformationparametermapping"
+  },
+  {
+    "file": "translationprocess.md",
+    "displayName": "Translation Process",
+    "logicalName": "translationprocess"
+  },
+  {
+    "file": "unstructuredfilesearchentity.md",
+    "displayName": "UnstructuredFileSearchEntity",
+    "logicalName": "unstructuredfilesearchentity"
+  },
+  {
+    "file": "unstructuredfilesearchrecord.md",
+    "displayName": "UnstructuredFileSearchRecord",
+    "logicalName": "unstructuredfilesearchrecord"
+  },
+  {
+    "file": "userform.md",
+    "displayName": "User Dashboard",
+    "logicalName": "userform"
+  },
+  {
+    "file": "usermapping.md",
+    "displayName": "User Mapping",
+    "logicalName": "usermapping"
+  },
+  {
+    "file": "usermobileofflineprofilemembership.md",
+    "displayName": "UserMobileOfflineProfileMembership",
+    "logicalName": "usermobileofflineprofilemembership"
+  },
+  {
+    "file": "userquery.md",
+    "displayName": "Saved View",
+    "logicalName": "userquery"
+  },
+  {
+    "file": "userqueryvisualization.md",
+    "displayName": "User Chart",
+    "logicalName": "userqueryvisualization"
+  },
+  {
+    "file": "userrating.md",
+    "displayName": "User Rating",
+    "logicalName": "userrating"
+  },
+  {
+    "file": "usersettings.md",
+    "displayName": "User Settings",
+    "logicalName": "usersettings"
+  },
+  {
+    "file": "viewasexamplequestion.md",
+    "displayName": "ViewAsExampleQuestion",
+    "logicalName": "viewasexamplequestion"
+  },
+  {
+    "file": "virtualentitymetadata.md",
+    "displayName": "Virtual Entity  Metadata",
+    "logicalName": "virtualentitymetadata"
+  },
+  {
+    "file": "webresource.md",
+    "displayName": "Web Resource",
+    "logicalName": "webresource"
+  },
+  {
+    "file": "webwizard.md",
+    "displayName": "Web Wizard",
+    "logicalName": "webwizard"
+  },
+  {
+    "file": "workflow.md",
+    "displayName": "Process",
+    "logicalName": "workflow"
+  },
+  {
+    "file": "workflowbinary.md",
+    "displayName": "Workflow Binary",
+    "logicalName": "workflowbinary"
+  },
+  {
+    "file": "workflowlog.md",
+    "displayName": "Process Log",
+    "logicalName": "workflowlog"
+  },
+  {
+    "file": "workflowmetadata.md",
+    "displayName": "Workflow Metadata",
+    "logicalName": "workflowmetadata"
+  },
+  {
+    "file": "workqueue.md",
+    "displayName": "Work Queue",
+    "logicalName": "workqueue"
+  },
+  {
+    "file": "workqueueitem.md",
+    "displayName": "Work Queue Item",
+    "logicalName": "workqueueitem"
+  }
+]
