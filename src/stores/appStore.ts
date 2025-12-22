@@ -108,52 +108,72 @@ export const useAppStore = defineStore('app', () => {
                 name += operationsOrder.filter(op => triggerOperations.value.includes(op)).join('');                
             }
             else if (modernFlowTriggerName.value == 'Recurrence') {
-                const intervalRaw = scheduleInterval.value.trim();
+                const intervalRaw = String(scheduleInterval.value ?? '').trim();
                 const frequency = scheduleFrequencyUnit.value.trim();
                 const interval = Number(intervalRaw);
-                if (intervalRaw && frequency && Number.isFinite(interval) && interval > 0) {
-                    const normalizeList = (value: string) =>
-                        value.split(',').map(item => item.trim()).filter(Boolean);
-                    const pluralize = (unit: string, count: number) => (count === 1 ? unit : `${unit}s`);
+                if (!intervalRaw || !frequency || !Number.isFinite(interval) || !Number.isInteger(interval) || interval <= 0) {
+                    return '';
+                }
 
-                    const extras: string[] = [];
-                    const days = scheduleOnDays.value;
+                const normalizeList = (value: string) =>
+                    value.split(',').map(item => item.trim()).filter(Boolean);
+                const pluralize = (unit: string, count: number) => (count === 1 ? unit : `${unit}s`);
+                const parseNumberList = (value: string, min: number, max: number) => {
+                    const items = normalizeList(value);
+                    if (!items.length) return [];
+                    const normalized = items.map(item => {
+                        if (!/^\d+$/.test(item)) return null;
+                        const number = Number(item);
+                        if (!Number.isInteger(number) || number < min || number > max) return null;
+                        return String(number).padStart(2, '0');
+                    });
+                    if (normalized.some(item => item === null)) return null;
+                    return normalized as string[];
+                };
 
-                    if (frequency === 'day' || frequency === 'week') {
-                        const hours = normalizeList(scheduleAtHours.value);
-                        const minutes = normalizeList(scheduleAtMinutes.value);
+                const extras: string[] = [];
+                const days = scheduleOnDays.value;
+                const dayOrder = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'];
+                const orderedDays = dayOrder.filter(day => days.includes(day));
+
+                if (frequency === 'day' || frequency === 'week') {
+                    const hours = parseNumberList(scheduleAtHours.value, 0, 23);
+                    const minutes = parseNumberList(scheduleAtMinutes.value, 0, 59);
+                    if (hours === null || minutes === null) {
+                        return '';
+                    }
+
+                    if (hours.length || minutes.length) {
                         let times: string[] = [];
                         if (hours.length && minutes.length) {
                             times = hours.flatMap(hour => minutes.map(minute => `${hour}:${minute}`));
                         } else if (hours.length) {
                             times = hours.map(hour => `${hour}:00`);
-                        } else if (minutes.length) {
-                            times = minutes.map(minute => `0:${minute}`);
-                        }
-
-                        if (times.length) {
-                            extras.push(times.join(','));
-                        }
-                    }
-
-                    let base = '';
-                    if (interval === 1) {
-                        if (frequency === 'week' && days.length) {
-                            base = days.join(',');
                         } else {
-                            base = frequency;
+                            times = minutes.map(minute => `00:${minute}`);
                         }
-                    } else {
-                        base = `${interval} ${pluralize(frequency, interval)}`;
-                    }
 
-                    if (frequency === 'week' && days.length && interval !== 1) {
-                        extras.unshift(days.join(','));
+                        extras.push(times.join(','));
                     }
-
-                    const extraSuffix = extras.length ? `@${extras.join('@')}` : '';
-                    name += `Every(${base}${extraSuffix})`;
                 }
+
+                let base = '';
+                if (interval === 1) {
+                    if (frequency === 'week' && orderedDays.length) {
+                        base = orderedDays.join(',');
+                    } else {
+                        base = frequency;
+                    }
+                } else {
+                    base = `${interval} ${pluralize(frequency, interval)}`;
+                }
+
+                if (frequency === 'week' && orderedDays.length && interval !== 1) {
+                    extras.unshift(orderedDays.join(','));
+                }
+
+                const extraSuffix = extras.length ? `@${extras.join('@')}` : '';
+                name += `Every(${base}${extraSuffix})`;
             }
 
             if(modernFlowTriggerName.value === 'SubscribeWebhookTrigger' && columnAndRowFilter.value.trim() !== '') {
