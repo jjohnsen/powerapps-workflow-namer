@@ -87,6 +87,11 @@ export const useAppStore = defineStore('app', () => {
     const primaryEntity = ref('');
     const triggerOperations = ref<string[]>([]);
     const columnAndRowFilter = ref('');
+    const scheduleInterval = ref('');
+    const scheduleFrequencyUnit = ref('');
+    const scheduleAtHours = ref('');
+    const scheduleAtMinutes = ref('');
+    const scheduleOnDays = ref<string[]>([]);
     const shortDescription = ref('');
 
     const suggestedName = computed(() => {
@@ -103,10 +108,55 @@ export const useAppStore = defineStore('app', () => {
                 name += operationsOrder.filter(op => triggerOperations.value.includes(op)).join('');                
             }
             else if (modernFlowTriggerName.value == 'Recurrence') {
-                name += 'Every()';
+                const intervalRaw = scheduleInterval.value.trim();
+                const frequency = scheduleFrequencyUnit.value.trim();
+                const interval = Number(intervalRaw);
+                if (intervalRaw && frequency && Number.isFinite(interval) && interval > 0) {
+                    const normalizeList = (value: string) =>
+                        value.split(',').map(item => item.trim()).filter(Boolean);
+                    const pluralize = (unit: string, count: number) => (count === 1 ? unit : `${unit}s`);
+
+                    const extras: string[] = [];
+                    const days = scheduleOnDays.value;
+
+                    if (frequency === 'day' || frequency === 'week') {
+                        const hours = normalizeList(scheduleAtHours.value);
+                        const minutes = normalizeList(scheduleAtMinutes.value);
+                        let times: string[] = [];
+                        if (hours.length && minutes.length) {
+                            times = hours.flatMap(hour => minutes.map(minute => `${hour}:${minute}`));
+                        } else if (hours.length) {
+                            times = hours.map(hour => `${hour}:00`);
+                        } else if (minutes.length) {
+                            times = minutes.map(minute => `0:${minute}`);
+                        }
+
+                        if (times.length) {
+                            extras.push(times.join(','));
+                        }
+                    }
+
+                    let base = '';
+                    if (interval === 1) {
+                        if (frequency === 'week' && days.length) {
+                            base = days.join(',');
+                        } else {
+                            base = frequency;
+                        }
+                    } else {
+                        base = `${interval} ${pluralize(frequency, interval)}`;
+                    }
+
+                    if (frequency === 'week' && days.length && interval !== 1) {
+                        extras.unshift(days.join(','));
+                    }
+
+                    const extraSuffix = extras.length ? `@${extras.join('@')}` : '';
+                    name += `Every(${base}${extraSuffix})`;
+                }
             }
 
-            if(columnAndRowFilter.value.trim() !== '') {
+            if(modernFlowTriggerName.value === 'SubscribeWebhookTrigger' && columnAndRowFilter.value.trim() !== '') {
                 name += `(${columnAndRowFilter.value.trim()})`;
             }
             
@@ -122,5 +172,18 @@ export const useAppStore = defineStore('app', () => {
     //         workflowCategory: 'modern_flow' as WorkflowCategoryKey,
     //     });
 
-    return { workflowCategory, modernFlowTriggerName, primaryEntity, triggerOperations, columnAndRowFilter, shortDescription, suggestedName };
+    return {
+        workflowCategory,
+        modernFlowTriggerName,
+        primaryEntity,
+        triggerOperations,
+        columnAndRowFilter,
+        scheduleInterval,
+        scheduleFrequencyUnit,
+        scheduleAtHours,
+        scheduleAtMinutes,
+        scheduleOnDays,
+        shortDescription,
+        suggestedName
+    };
 });
