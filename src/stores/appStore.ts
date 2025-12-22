@@ -92,7 +92,8 @@ export const useAppStore = defineStore('app', () => {
     const suggestedName = computed(() => {
         let name = '';
 
-        if (workflowCategory.value === 'modern_flow' && primaryEntity.value && triggerOperations.value.length) {
+        //  && triggerOperations.value.length
+        if (workflowCategory.value === 'modern_flow' && primaryEntity.value) {
             name += primaryEntity.value;
             name += '|'; 
 
@@ -100,6 +101,9 @@ export const useAppStore = defineStore('app', () => {
                 // Add triggerOperations in correct order C, U, D, A
                 const operationsOrder = ['C', 'U', 'D', 'A'];
                 name += operationsOrder.filter(op => triggerOperations.value.includes(op)).join('');                
+            }
+            else if (modernFlowTriggerName.value == 'Recurrence') {
+                name += 'Every()';
             }
 
             if(columnAndRowFilter.value.trim() !== '') {
