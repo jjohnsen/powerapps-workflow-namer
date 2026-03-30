@@ -1,3 +1,23 @@
+#
+They say naming things is the most diffuclut 
+Blah blah bla naming is important it allows us to x, y,z. This was espesialiy something we saw with the rise of the new admin interface (maker.powerapps.com) and power automate, as the workflows was no longer accessable directly under the entity.
+
+My main source for inspriation has been https with xxxx.
+
+The basic format is as follows: `Primary Entity|Trigger(Context): Description`
+
+The components:
+
+1. **Primary Entity:** Display name of the main table. Usually the triggering table for a flow, or the entity for a process. Pipe (|) is used as separator.
+    * Use `Global` if the logic in not tied to a spesific table
+2. **Trigger:** How the flow is triggered
+    * For Dataverse triggers:
+      *`C(...)` = Create    
+      *`U(...)` = Update    
+      *`CU(...)` = Create or Update
+      *`D(...)` = Delete
+  
+
 Her er den oppdaterte navnestandarden.
 
 Jeg har strammet inn reglene for **Child Flows** (alt må nå ha prefiks) og formalisert syntaksen i **parentesene** (forskjellen på endring og filter), slik vi diskuterte.

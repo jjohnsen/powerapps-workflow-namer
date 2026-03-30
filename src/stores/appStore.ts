@@ -87,11 +87,15 @@ export const useAppStore = defineStore('app', () => {
     const primaryEntity = ref('');
     const triggerOperations = ref<string[]>([]);
     const columnAndRowFilter = ref('');
-    const scheduleInterval = ref('');
-    const scheduleFrequencyUnit = ref('');
-    const scheduleAtHours = ref('');
-    const scheduleAtMinutes = ref('');
-    const scheduleOnDays = ref<string[]>([]);
+    const schedule = reactive({
+        frequency: '',
+        interval: '',
+        schedule: {
+            weekDays: [] as string[],
+            hours: '',
+            minutes: ''
+        }
+    });
     const shortDescription = ref('');
 
     const suggestedName = computed(() => {
@@ -108,16 +112,17 @@ export const useAppStore = defineStore('app', () => {
                 name += operationsOrder.filter(op => triggerOperations.value.includes(op)).join('');                
             }
             else if (modernFlowTriggerName.value == 'Recurrence') {
-                const intervalRaw = String(scheduleInterval.value ?? '').trim();
-                const frequency = scheduleFrequencyUnit.value.trim();
-                const interval = Number(intervalRaw);
-                if (!intervalRaw || !frequency || !Number.isFinite(interval) || !Number.isInteger(interval) || interval <= 0) {
-                    return '';
-                }
-
                 const normalizeList = (value: string) =>
                     value.split(',').map(item => item.trim()).filter(Boolean);
                 const pluralize = (unit: string, count: number) => (count === 1 ? unit : `${unit}s`);
+                const parseInterval = () => {
+                    const raw = String(schedule.interval ?? '').trim();
+                    const parsed = Number(raw);
+                    if (!raw || !Number.isFinite(parsed) || !Number.isInteger(parsed) || parsed <= 0) {
+                        return null;
+                    }
+                    return parsed;
+                };
                 const parseNumberList = (value: string, min: number, max: number) => {
                     const items = normalizeList(value);
                     if (!items.length) return [];
@@ -130,50 +135,58 @@ export const useAppStore = defineStore('app', () => {
                     if (normalized.some(item => item === null)) return null;
                     return normalized as string[];
                 };
-
-                const extras: string[] = [];
-                const days = scheduleOnDays.value;
-                const dayOrder = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'];
-                const orderedDays = dayOrder.filter(day => days.includes(day));
-
-                if (frequency === 'day' || frequency === 'week') {
-                    const hours = parseNumberList(scheduleAtHours.value, 0, 23);
-                    const minutes = parseNumberList(scheduleAtMinutes.value, 0, 59);
-                    if (hours === null || minutes === null) {
-                        return '';
+                const parseTimes = () => {
+                    const hours = parseNumberList(schedule.schedule.hours, 0, 23);
+                    const minutes = parseNumberList(schedule.schedule.minutes, 0, 59);
+                    if (hours === null || minutes === null) return null;
+                    if (!hours.length && !minutes.length) return [];
+                    if (hours.length && minutes.length) {
+                        return hours.flatMap(hour => minutes.map(minute => `${hour}:${minute}`));
                     }
-
-                    if (hours.length || minutes.length) {
-                        let times: string[] = [];
-                        if (hours.length && minutes.length) {
-                            times = hours.flatMap(hour => minutes.map(minute => `${hour}:${minute}`));
-                        } else if (hours.length) {
-                            times = hours.map(hour => `${hour}:00`);
-                        } else {
-                            times = minutes.map(minute => `00:${minute}`);
+                    if (hours.length) {
+                        return hours.map(hour => `${hour}:00`);
+                    }
+                    return minutes.map(minute => `00:${minute}`);
+                };
+                const orderDays = (days: string[]) => {
+                    const dayOrder = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'];
+                    return dayOrder.filter(day => days.includes(day));
+                };
+                const formatBase = (interval: number, frequency: string, orderedDays: string[]) => {
+                    if (interval === 1) {
+                        if (frequency === 'week' && orderedDays.length) {
+                            return orderedDays.join(',');
                         }
-
+                        return frequency;
+                    }
+                    return `${interval} ${pluralize(frequency, interval)}`;
+                };
+                const formatExtras = (frequency: string, orderedDays: string[], times: string[], interval: number) => {
+                    const extras: string[] = [];
+                    if (times.length) {
                         extras.push(times.join(','));
                     }
-                }
-
-                let base = '';
-                if (interval === 1) {
-                    if (frequency === 'week' && orderedDays.length) {
-                        base = orderedDays.join(',');
-                    } else {
-                        base = frequency;
+                    if (frequency === 'week' && orderedDays.length && interval !== 1) {
+                        extras.unshift(orderedDays.join(','));
                     }
-                } else {
-                    base = `${interval} ${pluralize(frequency, interval)}`;
+                    return extras.length ? `@${extras.join('@')}` : '';
+                };
+
+                const interval = parseInterval();
+                const frequency = schedule.frequency.trim();
+                if (!interval || !frequency) {
+                    return '';
                 }
 
-                if (frequency === 'week' && orderedDays.length && interval !== 1) {
-                    extras.unshift(orderedDays.join(','));
+                const orderedDays = orderDays(schedule.schedule.weekDays);
+                const times = (frequency === 'day' || frequency === 'week') ? parseTimes() : [];
+                if (times === null) {
+                    return '';
                 }
 
-                const extraSuffix = extras.length ? `@${extras.join('@')}` : '';
-                name += `Every(${base}${extraSuffix})`;
+                const base = formatBase(interval, frequency, orderedDays);
+                const extras = formatExtras(frequency, orderedDays, times, interval);
+                name += `Every(${base}${extras})`;
             }
 
             if(modernFlowTriggerName.value === 'SubscribeWebhookTrigger' && columnAndRowFilter.value.trim() !== '') {
@@ -198,11 +211,7 @@ export const useAppStore = defineStore('app', () => {
         primaryEntity,
         triggerOperations,
         columnAndRowFilter,
-        scheduleInterval,
-        scheduleFrequencyUnit,
-        scheduleAtHours,
-        scheduleAtMinutes,
-        scheduleOnDays,
+        schedule,
         shortDescription,
         suggestedName
     };

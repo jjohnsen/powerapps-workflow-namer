@@ -109,13 +109,13 @@
                     Interval
                 </label>
                 <input type="number" min="1" step="1" class="input w-full" placeholder="Example: 3"
-                    v-model="store.scheduleInterval">
+                    v-model="store.schedule.interval">
             </div>
             <div>
                 <label class="label-text font-semibold">
                     Frequency
                 </label>
-                <select class="select w-full" v-model="store.scheduleFrequencyUnit">
+                <select class="select w-full" v-model="store.schedule.frequency">
                     <option value="" disabled>Select frequency</option>
                     <option value="second">Second</option>
                     <option value="minute">Minute</option>
@@ -127,31 +127,31 @@
             </div>
         </div>
 
-        <div v-if="store.scheduleFrequencyUnit === 'day' || store.scheduleFrequencyUnit === 'week'"
+        <div v-if="store.schedule.frequency === 'day' || store.schedule.frequency === 'week'"
             class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-2">
             <div>
                 <label class="label-text font-semibold">
                     At these hours
                 </label>
                 <input type="text" class="input w-full" placeholder="Example: 4, 8, 12"
-                    v-model="store.scheduleAtHours">
+                    v-model="store.schedule.schedule.hours">
             </div>
             <div>
                 <label class="label-text font-semibold">
                     At these minutes
                 </label>
                 <input type="text" class="input w-full" placeholder="Example: 12, 23"
-                    v-model="store.scheduleAtMinutes">
+                    v-model="store.schedule.schedule.minutes">
             </div>
         </div>
 
-        <div v-if="store.scheduleFrequencyUnit === 'week'" class="mt-2">
+        <div v-if="store.schedule.frequency === 'week'" class="mt-2">
             <label class="label-text font-semibold">
                 On these days
             </label>
             <div class="w-full mt-2 flex flex-wrap gap-3">
                 <label v-for="day in weekDays" :key="day.value" class="label">
-                    <input type="checkbox" class="checkbox" :value="day.value" v-model="store.scheduleOnDays" />
+                    <input type="checkbox" class="checkbox" :value="day.value" v-model="store.schedule.schedule.weekDays" />
                     <span class="label-text text-sm text-gray-700">{{ day.label }}</span>
                 </label>
             </div>
